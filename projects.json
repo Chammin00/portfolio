@@ -815,5 +815,54 @@
             "action": "Engineered Invoke-BingRewardsSearch.ps1 and Register-BingRewardsTask.ps1 with SupportsShouldProcess dry-run support, strict type validation, randomized query pools, and scheduled task provisioning.",
             "result": "Delivered a zero-dependency Windows automation utility emitting structured PSCustomObject records with unattended daily Task Scheduler execution."
         }
+    },
+    {
+        "id": "bookmark-favorites",
+        "title": "Bookmark-Favorites: Automated Multi-Browser Project Sync Suite",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Cross-Browser Workspace Indexer & PowerShell 7 Sync Engine",
+        "description": "Automated Python and PowerShell 7 suite that scans all Antigravity project directories, detects HTML entry points and runtimes, exports Netscape HTML/JSON catalogs, and idempotently syncs an Antigravity Projects folder into Google Chrome and Microsoft Edge.",
+        "techStack": [
+            "Python 3.12",
+            "PowerShell 7",
+            "CmdletBinding",
+            "Chromium Bookmarks JSON",
+            "Netscape HTML Export"
+        ],
+        "architecture": "Two-stage Python and PowerShell 7 pipeline: generate_bookmarks.py traverses workspace directories to classify projects into 6 domain folders and generate projects-bookmarks.json plus Netscape HTML, while Sync-BrowserBookmarks.ps1 backs up local Chrome/Edge Bookmarks JSON files, computes collision-free node IDs, and replaces the Antigravity Projects toolbar folder idempotently.",
+        "businessImpact": "Eliminates context-switching across 60+ local engineering directories by keeping Chrome and Edge bookmarks bars automatically synchronized with every project's live entry point.",
+        "interviewStar": {
+            "situation": "Navigating dozens of local web apps, scripts, and research folders across Chrome and Edge required manual bookmark upkeep whenever new projects were created.",
+            "task": "Build an automated, idempotent sync pipeline that catalogs workspace entry points and safely updates native Chromium browser bookmarks.",
+            "action": "Engineered generate_bookmarks.py for runtime/entry-point discovery and Sync-BrowserBookmarks.ps1 with timestamped backups, SupportsShouldProcess dry-run safety, and browser process guards.",
+            "result": "Delivered one-command multi-browser bookmark synchronization with zero manual edits and full rollback backups."
+        }
+    },
+    {
+        "id": "google-flow-movies",
+        "title": "Google Flow Movies: DEAD CHANNEL 13 AI Anime Production Studio",
+        "category": "ai",
+        "categoryLabel": "AI & LLM Systems",
+        "badge": "Active Development",
+        "type": "Generative AI Cinema & Cel Sakuga Production Pipeline",
+        "description": "Structured generative anime production workspace featuring DEAD CHANNEL 13 (Rain on the Glass), pairing a visual-style-locked production bible, deterministic JSON shot manifest, 12-beat sakuga v2.0 rebuild blueprint, and canonical storyboard keyframes.",
+        "techStack": [
+            "Google Flow",
+            "Nano Banana 2",
+            "Veo 3.1 Lite",
+            "JSON Shot Manifests",
+            "Storyboard Keyframes",
+            "Sakuga Timing Blueprints"
+        ],
+        "architecture": "Prompt-and-asset production pipeline anchored by production_bible.md character locks, shots.json structured Nano Banana 2 image and Veo 3.1 Lite video parameters, a 12-beat sakuga_v2_blueprint.md timing specification, and canonical start/end keyframe banks in frames/ and frames_v2/.",
+        "businessImpact": "Transforms ad-hoc AI video prompting into a reproducible, studio-disciplined multi-cut animation workflow with consistent character design, lensing, and audio-visual pacing.",
+        "interviewStar": {
+            "situation": "Generative video models frequently suffer from character drift, floaty pacing, and inconsistent lighting across multi-shot action sequences.",
+            "task": "Architect a structured production manifest and keyframe workflow to enforce 1990s cel animation continuity and tight sakuga pacing.",
+            "action": "Created a detailed production bible, deterministic shots.json schema, 12-beat micro-cut timing blueprint, and curated canonical keyframe sets for start-to-end frame anchoring.",
+            "result": "Established a repeatable multi-cut AI anime production pipeline maintaining consistent character silhouettes, 16:9 framing, and synchronized audio cues."
+        }
     }
 ]

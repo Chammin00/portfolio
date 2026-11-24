@@ -137,6 +137,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Compiles tailored Modelfiles (project-forge, dev-deepseek, gamecraft-ai) for private local inference with zero cloud data exposure.
   - Automated nightly retraining loops and Git state checkpoints managed via Windows automation.
 
+#### [Google Flow Movies: DEAD CHANNEL 13 AI Anime Production Studio](https://github.com/Chammin00/google-flow-movies)
+* **Category:** Generative Cinema Pipeline & 1990s Cel Sakuga Production Architecture
+* **Tech Stack:** `Google Flow` `Nano Banana 2` `Veo 3.1 Lite` `JSON Shot Manifests` `Storyboard Keyframes` `Sakuga Timing Blueprints`
+* **Overview:** Structured generative anime production workspace featuring *DEAD CHANNEL 13 ("Rain on the Glass")*, combining a visual-style-locked production bible, 5-cut JSON shot manifest, 12-beat sakuga v2.0 rebuild blueprint, and canonical storyboard keyframes.
+* **Key Architecture & Interview Highlights:**
+  - Authored a deterministic `shots.json` manifest encoding character visual locks, camera lenses (14mm fisheye chase, Dutch angles), audio cues, and dual `Nano Banana 2` / `Veo 3.1 Lite` generation parameters.
+  - Engineered a 12-beat *Sakuga v2.0* timing blueprint (`sakuga_v2_blueprint.md`) applying `0.4s–2.2s` micro-cut compression, `12fps` on-twos melee accents, *Hakukoma*/*Kurokoma* hit-stops, and vacuum-silence audio drops.
+  - Curated 28 canonical keyframe and storyboard assets (`frames/`, `frames_v2/`, `storyboard_sheet.png`) for reproducible multi-cut continuity.
+
 ---
 
 ### 2. ðŸ›¡ï¸ Enterprise Cybersecurity & Systems Infrastructure
@@ -253,6 +262,14 @@ Here are the key systems and applications actively in development, demonstrating
 * **Key Architecture & Interview Highlights:**
   - Implements `[CmdletBinding(SupportsShouldProcess)]` across `Invoke-BingRewardsSearch.ps1` and `Register-BingRewardsTask.ps1` with strict parameter validation, `-WhatIf` dry-run safety, and structured `[PSCustomObject]` pipeline output.
   - Dynamically locates `msedge.exe`, rotates randomized inter-search delays, targets configurable Edge profile directories, and provisions an automated daily `BingRewardsDailySearch` scheduled task.
+
+#### [Bookmark-Favorites: Automated Multi-Browser Project Sync Suite](https://github.com/Chammin00/bookmark-favorites)
+* **Category:** Cross-Browser Workspace Indexing & PowerShell 7 Automation
+* **Tech Stack:** `Python 3.12` `PowerShell 7` `CmdletBinding` `Chromium Bookmarks JSON` `Netscape HTML Export`
+* **Overview:** Automated project discovery and multi-browser bookmark synchronization engine that scans the Antigravity workspace, resolves entry HTML or folder targets across 6 categorized wings, exports Netscape HTML/JSON catalogs, and injects an idempotent `Antigravity Projects` toolbar directly into Chrome and Edge.
+* **Key Architecture & Interview Highlights:**
+  - `generate_bookmarks.py` discovers root/nested `index.html` entry points, detects Python/Node/PS1 runtimes, and compiles categorized Netscape HTML (`antigravity-all-projects-bookmarks.html`) and JSON (`projects-bookmarks.json`) manifests.
+  - `Sync-BrowserBookmarks.ps1` and `Run-BookmarkSync.ps1` safely back up Chromium `Bookmarks` files, assign non-colliding IDs/GUIDs, and perform idempotent toolbar updates with `-WhatIf` and `-CloseBrowsers` safeguards.
 
 ---
 
