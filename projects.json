@@ -864,5 +864,56 @@
             "action": "Created a detailed production bible, deterministic shots.json schema, 12-beat micro-cut timing blueprint, and curated canonical keyframe sets for start-to-end frame anchoring.",
             "result": "Established a repeatable multi-cut AI anime production pipeline maintaining consistent character silhouettes, 16:9 framing, and synchronized audio cues."
         }
+    },
+    {
+        "id": "google-flow-music",
+        "title": "Google Flow Music: Central Soundtrack, Stem & Cross-Project Audio Hub",
+        "category": "ai",
+        "categoryLabel": "AI & LLM Systems",
+        "badge": "Production-Ready",
+        "type": "Generative Audio Vault, LUFS Mastering & Adaptive Game Stem Pipeline",
+        "description": "Unified audio vault, FFmpeg loudness normalizer, adaptive 4-stem game exporter, dialogue-ducked video score mixer, and FastMCP integration bridge powering 12 creative, gaming, YouTube, and web app targets.",
+        "techStack": [
+            "Google Flow Music",
+            "PowerShell 5.1 / 7+",
+            "FFmpeg / FFprobe",
+            "LUFS Normalization",
+            "Godot 4 / Unity 6 / UE5",
+            "Web Audio API",
+            "FastMCP"
+        ],
+        "architecture": "PowerShell modular pipeline (FlowMusicCommon.psm1, Sync-FlowMusicVault.ps1, Invoke-DeadChannelScoreMix.ps1, Export-GameAudioStems.ps1) that measures integrated master loudness once per target (-14 LUFS YouTube, -16 LUFS Movies/Games, -18 LUFS Web/AAC) and applies identical gain offsets and limiters across master and drums/bass/instruments/vocals stems, paired with cross-engine adaptive audio templates.",
+        "businessImpact": "Eliminates manual audio mastering, LUFS drift, and stem desynchronization across YouTube channels, anime episode dubs, and multi-engine game prototypes.",
+        "interviewStar": {
+            "situation": "Generating AI soundtracks across separate YouTube channels, anime episodes, and game engines produced inconsistent loudness levels, stem mix drift, and manual export bottlenecks.",
+            "task": "Architect a single audio vault and deterministic mastering pipeline capable of syncing normalized masters and sample-aligned adaptive stems across 12 heterogeneous targets.",
+            "action": "Built PowerShell 5.1/7+ FFmpeg orchestration scripts with locked master-to-stem gain offsets, 18 structured soundtrack briefs across 3 packs, cross-engine templates (Godot 4, Unity 6, UE5, Web Audio), and automated pipeline tests.",
+            "result": "Standardized multi-target audio delivery with one-command vault synchronization, dialogue-ducked video scoring, and zero stem balance distortion."
+        }
+    },
+    {
+        "id": "maps-and-wikipedia",
+        "title": "Offline Wikipedia, World Maps & GPS Reference Hub",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Offline Geospatial Index, Encyclopedia Engine & Python CLI Toolkit",
+        "description": "Centralized offline knowledge base, global vector/raster map engine, and GPS place index exposing a reusable refdata Python package and CLI over local Wikipedia Kiwix ZIM, GeoNames SQLite, and Natural Earth datasets.",
+        "techStack": [
+            "Python 3.12",
+            "SQLite (R-Tree & FTS5)",
+            "Kiwix ZIM",
+            "Natural Earth GeoPackage",
+            "GeoTIFF",
+            "Pytest"
+        ],
+        "architecture": "Modular Python package (GeoDatabase, WorldMap, WikipediaArchive, ReferenceHub) backed by a 13.48M-place GeoNames SQLite database with R-Tree spatial and FTS5 full-text indexes, 183 Natural Earth GeoPackage layers, GeoTIFF basemaps, and a SHA-256-verified English Wikipedia Kiwix ZIM archive (19.19M articles), indexed via manifest.json.",
+        "businessImpact": "Provides air-gapped, zero-latency reverse geocoding, vector map boundary lookup, and full-text encyclopedic context for autonomous agents and offline desktop utilities.",
+        "interviewStar": {
+            "situation": "Local AI agents and field utilities frequently depend on rate-limited cloud geocoding, map tile, and encyclopedia APIs that fail in offline or air-gapped environments.",
+            "task": "Build a unified local reference hub combining global place search, reverse geocoding, vector polygon containment, and full-text Wikipedia retrieval.",
+            "action": "Engineered scripts to ingest and index GeoNames into SQLite R-Tree/FTS5, wrapped Natural Earth GeoPackage and Kiwix ZIM behind the refdata Python API and CLI, and verified location lookups with pytest.",
+            "result": "Delivered instant offline GPS-to-context resolution across 13.48M places, 183 map layers, and 19.19M Wikipedia entries with zero external API calls."
+        }
     }
 ]

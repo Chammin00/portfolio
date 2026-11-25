@@ -146,6 +146,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Engineered a 12-beat *Sakuga v2.0* timing blueprint (`sakuga_v2_blueprint.md`) applying `0.4s–2.2s` micro-cut compression, `12fps` on-twos melee accents, *Hakukoma*/*Kurokoma* hit-stops, and vacuum-silence audio drops.
   - Curated 28 canonical keyframe and storyboard assets (`frames/`, `frames_v2/`, `storyboard_sheet.png`) for reproducible multi-cut continuity.
 
+#### [Google Flow Music: Central Soundtrack, Stem & Cross-Project Audio Hub](https://github.com/Chammin00/google-flow-music)
+* **Category:** Generative Audio Vault, Loudness Mastering & Adaptive Game Stem Pipeline
+* **Tech Stack:** `Google Flow Music` `PowerShell 5.1 / 7+` `FFmpeg / FFprobe` `LUFS Normalization` `Godot 4 / Unity 6 / UE5` `Web Audio API` `FastMCP`
+* **Overview:** Unified audio vault, LUFS loudness normalizer, adaptive 4-stem game exporter, dialogue-ducked video score mixer, and FastMCP integration bridge powering 12 creative, gaming, YouTube, and web targets.
+* **Key Architecture & Interview Highlights:**
+  - Engineered `Sync-FlowMusicVault.ps1` and `FlowMusicCommon.psm1` to measure integrated loudness once per target (`-14` LUFS YouTube, `-16` LUFS Movies/Games, `-18` LUFS Web/AAC) and apply identical gain offsets + limiters across `master` and `drums`/`bass`/`instruments`/`vocals` stems.
+  - Authored 3 soundtrack packs (18 briefs across *DEAD CHANNEL 13*, monetization-safe YouTube beats, and adaptive Game Studio OSTs) alongside cross-engine playback templates for Godot 4 (`AudioStreamSynchronized`), Unity 6 (`AudioSettings.dspTime`), Unreal Engine 5, and Web Audio API.
+  - Automated end-to-end FFmpeg, vault, pack, and MCP registration validation via `Test-FlowMusicPipeline.ps1`.
+
 ---
 
 ### 2. ðŸ›¡ï¸ Enterprise Cybersecurity & Systems Infrastructure
@@ -270,6 +279,15 @@ Here are the key systems and applications actively in development, demonstrating
 * **Key Architecture & Interview Highlights:**
   - `generate_bookmarks.py` discovers root/nested `index.html` entry points, detects Python/Node/PS1 runtimes, and compiles categorized Netscape HTML (`antigravity-all-projects-bookmarks.html`) and JSON (`projects-bookmarks.json`) manifests.
   - `Sync-BrowserBookmarks.ps1` and `Run-BookmarkSync.ps1` safely back up Chromium `Bookmarks` files, assign non-colliding IDs/GUIDs, and perform idempotent toolbar updates with `-WhatIf` and `-CloseBrowsers` safeguards.
+
+#### [Offline Wikipedia, World Maps & GPS Reference Hub](https://github.com/Chammin00/maps-and-wikipedia)
+* **Category:** Offline Geospatial Indexing, Encyclopedia Retrieval & Python CLI Toolkit
+* **Tech Stack:** `Python 3.12` `SQLite (R-Tree & FTS5)` `Kiwix ZIM` `Natural Earth GeoPackage` `GeoTIFF` `Pytest`
+* **Overview:** Centralized offline knowledge base, global vector/raster map query engine, and GPS place index exposing a reusable Python library (`refdata`) and CLI over locally hosted Wikipedia, GeoNames, and Natural Earth datasets.
+* **Key Architecture & Interview Highlights:**
+  - Built `GeoDatabase` on a compiled SQLite database indexing `13,484,425` GeoNames places with SQLite **R-Tree** bounding-box/radius spatial queries and **FTS5** full-text search.
+  - Integrated `WorldMap` across `183` Natural Earth GeoPackage vector layers and GeoTIFF rasters alongside `WikipediaArchive` for SHA-256-verified Kiwix ZIM (`19.19M` articles) full-text search and `ReferenceHub.describe_location` unified GPS context lookup.
+  - Backed by automated manifest verification (`update_manifest.py`) and end-to-end `pytest` coverage (`tests/test_refdata.py`).
 
 ---
 
