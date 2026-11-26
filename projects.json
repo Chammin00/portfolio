@@ -915,5 +915,31 @@
             "action": "Engineered scripts to ingest and index GeoNames into SQLite R-Tree/FTS5, wrapped Natural Earth GeoPackage and Kiwix ZIM behind the refdata Python API and CLI, and verified location lookups with pytest.",
             "result": "Delivered instant offline GPS-to-context resolution across 13.48M places, 183 map layers, and 19.19M Wikipedia entries with zero external API calls."
         }
+    },
+    {
+        "id": "sona-media-player",
+        "title": "SONA: Zero-Dependency Studio Audio & Video Media Player",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Native ES Module PWA & Electron Media Workstation",
+        "description": "Visual-first, zero-dependency audio and video media player featuring a 10-band biquad Web Audio equalizer, 5 real-time canvas visualizers, VTT/SRT subtitle support, A-B loop & cue markers, and offline IndexedDB library storage across PWA and Electron desktop targets.",
+        "techStack": [
+            "Vanilla ES Modules",
+            "Web Audio API",
+            "HTML5 Canvas",
+            "PWA / Service Worker",
+            "Node.js",
+            "Electron",
+            "PowerShell 7"
+        ],
+        "architecture": "Modular zero-dependency ES module architecture pairing audioEngine.js (10-band biquad EQ across 32 Hz-16 kHz with 7 presets) and 5 canvas visualizers (auroraShader, harmonicHalo, prismBars, oscilloscope, nebulaWarp) with client-side metadata/waveform/palette extraction, IndexedDB persistence, a Node.js LAN streaming server (server.mjs), and a sandboxed Electron desktop shell.",
+        "businessImpact": "Delivers a responsive, offline-capable cross-platform audio and video workstation across mobile browsers, LAN streams, and desktop without third-party frontend frameworks or bloated media libraries.",
+        "interviewStar": {
+            "situation": "Modern web and desktop media players frequently ship hundreds of megabytes of framework dependencies while lacking studio-grade EQ, real-time visualizers, or offline local library persistence.",
+            "task": "Architect a zero-dependency audio and video workstation running identically as an installable mobile PWA, LAN web app, and sandboxed Electron desktop application.",
+            "action": "Built a native ES Module Web Audio 10-band biquad equalizer, five procedural Canvas visualizers, IndexedDB media/playlist persistence, VTT/SRT subtitle parsing, and a Node.js HTTP range server with PowerShell launch automation.",
+            "result": "Delivered a lightweight, instant-loading studio media player with offline PWA caching, adaptive color palettes, and hardware-isolated Electron playback."
+        }
     }
 ]

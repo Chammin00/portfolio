@@ -289,6 +289,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Integrated `WorldMap` across `183` Natural Earth GeoPackage vector layers and GeoTIFF rasters alongside `WikipediaArchive` for SHA-256-verified Kiwix ZIM (`19.19M` articles) full-text search and `ReferenceHub.describe_location` unified GPS context lookup.
   - Backed by automated manifest verification (`update_manifest.py`) and end-to-end `pytest` coverage (`tests/test_refdata.py`).
 
+#### [SONA: Zero-Dependency Studio Audio & Video Media Player](https://github.com/Chammin00/sona-media-player)
+* **Category:** Native ES Module Web, PWA & Electron Media Engine
+* **Tech Stack:** `Vanilla ES Modules` `Web Audio API` `HTML5 Canvas` `PWA / Service Worker` `Node.js` `Electron` `PowerShell 7`
+* **Overview:** Visual-first, zero-dependency audio and video studio media player delivering a 10-band biquad parametric equalizer, 5 real-time canvas visualizers, VTT/SRT subtitle parsing, A-B loop & cue markers, and offline IndexedDB persistence across mobile PWA and Electron desktop targets.
+* **Key Architecture & Interview Highlights:**
+  - Built a custom `audioEngine.js` Web Audio pipeline featuring a 10-band biquad filter equalizer (`32 Hz–16 kHz`) with 7 curated presets alongside 5 modular visualizers (`auroraShader`, `harmonicHalo`, `prismBars`, `oscilloscope`, `nebulaWarp`).
+  - Engineered zero-dependency metadata extraction, waveform peak generation, adaptive artwork palette extraction, and IndexedDB library/playlist storage in pure ES modules.
+  - Packaged with a Node.js LAN streaming server (`server.mjs`), Service Worker offline shell (`sw.js`), PowerShell launcher (`Launch-SONA.ps1`), and sandboxed Electron desktop wrapper (`electron/main.cjs`).
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators
