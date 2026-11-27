@@ -941,5 +941,58 @@
             "action": "Built a native ES Module Web Audio 10-band biquad equalizer, five procedural Canvas visualizers, IndexedDB media/playlist persistence, VTT/SRT subtitle parsing, and a Node.js HTTP range server with PowerShell launch automation.",
             "result": "Delivered a lightweight, instant-loading studio media player with offline PWA caching, adaptive color palettes, and hardware-isolated Electron playback."
         }
+    },
+    {
+        "id": "foldnav",
+        "title": "FoldNav: Z Fold6 3D Navigation Cockpit & Floating Telemetry HUD",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Foldable Android 3D Navigation & Floating HUD Service",
+        "description": "Native Kotlin and Jetpack Compose navigation cockpit for Galaxy Z Fold6 featuring MapLibre 3D extruded map themes, custom vector vehicle cursors, hinge-angle Flex Mode switching, OSRM routing, voice cues, and a floating telemetry HUD over Google Maps.",
+        "techStack": [
+            "Kotlin",
+            "Jetpack Compose",
+            "MapLibre GL SDK 11",
+            "Jetpack WindowManager",
+            "OSRM / Nominatim",
+            "Android Sensors",
+            "PowerShell 7"
+        ],
+        "architecture": "Modular Android application (MainActivity.kt, MapStyleFactory.kt, CursorBitmapFactory.kt, RoutingClient.kt, FoldTelemetryEngine.kt, FoldVoiceAnnouncer.kt, FoldHudOverlayService.kt) combining hardware hinge-angle and linear-acceleration sensors with Jetpack WindowManager FoldingFeature detection, Nominatim/OSRM route geometry, and a persistent foreground WindowManager HUD overlay alongside Invoke-FoldNavBuild.ps1 out-of-Drive Gradle builds.",
+        "businessImpact": "Delivers an authentic dual-screen foldable navigation cockpit and persistent speed/heading/G-force telemetry pill that pairs seamlessly with external navigation apps.",
+        "interviewStar": {
+            "situation": "Standard mobile map apps do not adapt to foldable hinge-angle Flex Mode ergonomics or expose persistent lateral/longitudinal G-force and speed HUD telemetry over third-party navigation.",
+            "task": "Build a foldable-first Android navigation app with custom 3D map themes, hardware hinge telemetry, voice routing, and an overlay HUD service.",
+            "action": "Engineered a Jetpack Compose and MapLibre GL 11 application with three custom 3D themes, five vector cursors, FoldTelemetryEngine sensor fusion, OSRM driving route resolution, and FoldHudOverlayService.",
+            "result": "Delivered a compact, R8-minified foldable navigation suite with live Flex Mode transitions, interactive 3D demo cruise, and a draggable overlay HUD."
+        }
+    },
+    {
+        "id": "human-motion-inputs",
+        "title": "Human Motion Inputs: Webcam Motion Capture, Dribble Studio & Input Emulator",
+        "category": "ai",
+        "categoryLabel": "AI & LLM Systems",
+        "badge": "Production-Ready",
+        "type": "Real-Time MediaPipe Motion Capture, 3D Web Studio & Input Emulation Toolkit",
+        "description": "Real-time webcam motion capture, basketball dribble tracking, live 3D web studio, and multi-channel Windows input emulation toolkit powered by MediaPipe Tasks vision models, One-Euro smoothing, and interactive camera rhythm and math games.",
+        "techStack": [
+            "Python 3.12",
+            "uv",
+            "MediaPipe Tasks",
+            "OpenCV",
+            "WebSockets",
+            "OSC UDP",
+            "ViGEmBus",
+            "Pytest"
+        ],
+        "architecture": "Decoupled computer-vision and input-emulation pipeline (tracker.py, filters.py, kinematics.py, ball_tracker.py, dribble.py, room_scanner.py, web_studio.py) running 4 MediaPipe Tasks models (pose, hand, face, and EfficientDet object detection + HSV ball lock) and dispatching smoothed signals to WebSocket 3D studio/game UIs (Court Hero and Math Grab), keyboard/mouse, OSC UDP (127.0.0.1:9000), and virtual Xbox 360 gamepad emulators.",
+        "businessImpact": "Transforms a standard desktop webcam into a low-latency full-body motion controller, interactive sports/fitness rhythm studio, and multi-target game/3D engine telemetry bridge.",
+        "interviewStar": {
+            "situation": "Desktop motion-capture and gesture input workflows typically require expensive specialized tracking hardware or suffer from jittery landmark outputs.",
+            "task": "Architect a low-latency Python computer vision toolkit using a standard Logitech C920 webcam with smoothed kinematics, interactive 3D visualization, and safe OS input emulation.",
+            "action": "Integrated MediaPipe Tasks pose, hand, face, and object detectors with One-Euro filtering, built a WebSocket-backed 3D studio plus Court Hero and Math Grab games, and isolated uv environments in %LOCALAPPDATA% with 7 pytest suites.",
+            "result": "Delivered a multi-mode motion tracking and emulation suite supporting preview, WASD, Air Mouse, OSC, and ViGEmBus gamepad channels with JSONL recording/replay."
+        }
     }
 ]

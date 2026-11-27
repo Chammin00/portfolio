@@ -155,6 +155,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Authored 3 soundtrack packs (18 briefs across *DEAD CHANNEL 13*, monetization-safe YouTube beats, and adaptive Game Studio OSTs) alongside cross-engine playback templates for Godot 4 (`AudioStreamSynchronized`), Unity 6 (`AudioSettings.dspTime`), Unreal Engine 5, and Web Audio API.
   - Automated end-to-end FFmpeg, vault, pack, and MCP registration validation via `Test-FlowMusicPipeline.ps1`.
 
+#### [Human Motion Inputs: Webcam Motion Capture, Dribble Studio & Input Emulator](https://github.com/Chammin00/human-motion-inputs)
+* **Category:** Real-Time Computer Vision, 3D Web Studio & Input Emulation
+* **Tech Stack:** `Python 3.12` `uv` `MediaPipe Tasks` `OpenCV` `WebSockets` `OSC UDP` `ViGEmBus` `PowerShell 7` `Pytest`
+* **Overview:** Real-time webcam motion capture, basketball dribble tracking, live 3D web studio, and Windows input emulation toolkit calibrated for Logitech C920, bundling interactive camera games (*Court Hero* & *Math Grab*) and multi-channel input streaming.
+* **Key Architecture & Interview Highlights:**
+  - Integrates 4 MediaPipe Tasks vision pipelines (`pose_landmarker_full`, `hand_landmarker`, `face_landmarker`, and `efficientdet_lite0` + HSV color-lock) with One-Euro filtering (`filters.py`) and 3D kinematics (`kinematics.py`).
+  - Streams live telemetry to an interactive 3D Web Studio, *Court Hero* rhythm dribble game, and *Math Grab* hand-tracking game alongside WASD keyboard, Air Mouse pinch-click, OSC UDP (`127.0.0.1:9000`), and optional ViGEmBus Xbox 360 gamepad emulators.
+  - Isolates `.venv` under `%LOCALAPPDATA%` via `Invoke-Setup.ps1` to prevent Google Drive sync lock contention and includes 7 `pytest` unit/integration suites.
+
 ---
 
 ### 2. ðŸ›¡ï¸ Enterprise Cybersecurity & Systems Infrastructure
@@ -297,6 +306,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built a custom `audioEngine.js` Web Audio pipeline featuring a 10-band biquad filter equalizer (`32 Hz–16 kHz`) with 7 curated presets alongside 5 modular visualizers (`auroraShader`, `harmonicHalo`, `prismBars`, `oscilloscope`, `nebulaWarp`).
   - Engineered zero-dependency metadata extraction, waveform peak generation, adaptive artwork palette extraction, and IndexedDB library/playlist storage in pure ES modules.
   - Packaged with a Node.js LAN streaming server (`server.mjs`), Service Worker offline shell (`sw.js`), PowerShell launcher (`Launch-SONA.ps1`), and sandboxed Electron desktop wrapper (`electron/main.cjs`).
+
+#### [FoldNav: Z Fold6 3D Navigation Cockpit & Floating Telemetry HUD](https://github.com/Chammin00/foldnav)
+* **Category:** Foldable Android Navigation, 3D Mapping & Telemetry Overlay
+* **Tech Stack:** `Kotlin` `Jetpack Compose` `MapLibre GL SDK 11` `Jetpack WindowManager` `OSRM / Nominatim` `Android Sensors` `PowerShell 7`
+* **Overview:** Native Android foldable navigation cockpit engineered for Galaxy Z Fold6 featuring extruded 3D MapLibre styles, custom vector vehicle cursors, hinge-aware Flex Mode telemetry, voice turn prompts, and a floating overlay HUD over Google Maps.
+* **Key Architecture & Interview Highlights:**
+  - Built `FoldTelemetryEngine` combining `Sensor.TYPE_HINGE_ANGLE`, `TYPE_LINEAR_ACCELERATION`, `WindowInfoTracker` `FoldingFeature`, live GPS, and a Chicago 3D Demo Cruise mode.
+  - Implemented 3 custom 3D map themes (`Neo-Tokyo 3D`, `Obsidian & Gold`, `Stealth Radar`), 5 vector navigation cursors (`CursorBitmapFactory`), Nominatim geocoding + OSRM driving route client (`RoutingClient`), and `FoldHudOverlayService` floating speed/heading/G-force HUD.
+  - Automated out-of-Drive Gradle builds and APK artifact staging via `Invoke-FoldNavBuild.ps1`.
 
 ---
 
