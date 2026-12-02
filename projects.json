@@ -994,5 +994,55 @@
             "action": "Integrated MediaPipe Tasks pose, hand, face, and object detectors with One-Euro filtering, built a WebSocket-backed 3D studio plus Court Hero and Math Grab games, and isolated uv environments in %LOCALAPPDATA% with 7 pytest suites.",
             "result": "Delivered a multi-mode motion tracking and emulation suite supporting preview, WASD, Air Mouse, OSC, and ViGEmBus gamepad channels with JSONL recording/replay."
         }
+    },
+    {
+        "id": "folddeck",
+        "title": "FoldDeck: Foldable Half-Screen Laptop Keyboard & Trackpad IME",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Android Foldable System IME & Half-Screen Keyboard Deck",
+        "description": "Native Kotlin Android Input Method Service (IME) and Compose setup suite that transforms the bottom 50% of an unfolded foldable screen or Flex Laptop posture into a laptop-style keyboard with an integrated cursor trackpad deck while compacting cleanly on Cover Screens.",
+        "techStack": [
+            "Kotlin",
+            "Jetpack Compose",
+            "Android InputMethodService",
+            "Jetpack WindowManager",
+            "Hinge Angle Sensor",
+            "JUnit 4",
+            "PowerShell 7"
+        ],
+        "architecture": "Built around the pure computeFoldableHalfScreenKeyboard geometry engine (FoldableKeyboardLayout.kt) and FoldDeckImeService (InputMethodService + Sensor.TYPE_HINGE_ANGLE listener), dynamically switching between a 50% unfolded/Flex Laptop split (utility bar, dedicated numbers row, QWERTY/symbols rows, and cursor trackpad deck) and a ~34% Cover Screen layout while keeping onEvaluateFullscreenMode() disabled so active apps remain visible above the crease.",
+        "businessImpact": "Turns dual-screen foldable phones into pocket-sized mini-laptops for terminal work, document editing, and note-taking without obscuring the upper workspace.",
+        "interviewStar": {
+            "situation": "Standard mobile virtual keyboards waste or poorly partition large foldable inner displays and fail to adapt between Cover Screen one-hand typing and half-open Flex Laptop postures.",
+            "task": "Engineer a reusable half-screen layout function and system-wide Android IME that snaps cleanly to foldable hinge geometry and includes laptop cursor controls.",
+            "action": "Implemented computeFoldableHalfScreenKeyboard and FoldableHalfScreenScaffold in Kotlin/Compose, built FoldDeckImeService with hinge sensor tracking and an integrated trackpad deck, verified layout postures with JUnit 4 tests, and automated R8-minified APK builds via Invoke-FoldDeckBuild.ps1.",
+            "result": "Delivered a system-wide foldable IME and reusable Compose scaffold maintaining an exact 50/50 top-workspace/bottom-keyboard split when unfolded and compact 34% height when folded."
+        }
+    },
+    {
+        "id": "command-helper",
+        "title": "ShellDeck: Linux Bash & PowerShell Command Helper",
+        "category": "security",
+        "categoryLabel": "Cybersecurity & Systems",
+        "badge": "Production-Ready",
+        "type": "Interactive Dual-Shell Command Reference & Playbook Studio",
+        "description": "Zero-dependency dual-shell command reference and troubleshooting studio mapping 35 curated Linux Bash (RHEL/Debian) and PowerShell (5.1/7+) commands across 8 operational categories alongside 4 multi-step incident playbooks, live {{param}} inputs, and custom snippet management.",
+        "techStack": [
+            "JavaScript (ES6+)",
+            "HTML5 / CSS3",
+            "Linux Bash (RHEL / Debian)",
+            "PowerShell 5.1 / 7+",
+            "LocalStorage"
+        ],
+        "architecture": "Client-side single-page workstation (index.html, app.js, commands.js, styles.css) with PowerShell launcher (launch.ps1), featuring dynamic {{param}} placeholder extraction and live command interpolation, Both/Linux/PowerShell view switching, risk-level filtering (Safe, Caution, Destructive), keyboard-driven navigation (Ctrl+K, Up/Down, Enter/Shift+Enter copy), custom snippet CRUD, and JSON import/export backup.",
+        "businessImpact": "Accelerates cross-platform Linux and Windows systems administration by eliminating syntax lookup friction and standardizing safe, repeatable remediation playbooks.",
+        "interviewStar": {
+            "situation": "Systems and infrastructure engineers constantly context-switch between RHEL/Debian Bash and Windows PowerShell, risking syntax errors or unsafe destructive flags during incident triage.",
+            "task": "Build a fast, offline-capable dual-shell command helper with side-by-side Linux and PowerShell equivalents, live parameter substitution, flag breakdowns, and guided troubleshooting playbooks.",
+            "action": "Developed ShellDeck in pure ES6 JavaScript and CSS with 35 paired commands across 8 sysadmin domains, 4 multi-step playbooks, risk classification badges, keyboard-first copy shortcuts, and localStorage-backed custom snippet sync.",
+            "result": "Delivered an instant-loading offline workstation tool enabling one-keystroke parameterized command copying across Linux and PowerShell."
+        }
     }
 ]

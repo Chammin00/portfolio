@@ -196,6 +196,14 @@ Here are the key systems and applications actively in development, demonstrating
 * **Tech Stack:** `Python` `REST APIs` `XML Filter Engine` `JSON Database`
 * **Overview:** Privacy protection engine that maps data brokers, compiles automated Gmail spam filter rules (XML & Python), and logs ongoing opt-out deletion requests across major consumer data aggregators.
 
+#### [ShellDeck: Linux Bash & PowerShell Command Helper](https://github.com/Chammin00/command-helper)
+* **Category:** Cross-Platform SysAdmin Command Reference & Playbook Studio
+* **Tech Stack:** `JavaScript (ES6+)` `HTML5 / CSS3` `Linux Bash (RHEL / Debian)` `PowerShell 5.1 / 7+` `LocalStorage`
+* **Overview:** Zero-dependency dual-shell command reference and troubleshooting studio pairing 35 curated Linux Bash and PowerShell commands across 8 operational categories with 4 multi-step incident playbooks, live `{{param}}` placeholder substitution, and flag explanations.
+* **Key Architecture & Interview Highlights:**
+  - Built side-by-side Bash and PowerShell views with risk-level filtering (`Safe`, `Caution`, `Destructive`), expandable flag breakdowns, and keyboard-first shortcuts (`Ctrl+K`, `Enter` / `Shift+Enter` copy).
+  - Supports custom `{{param}}` snippet creation, pinning, recent command history, and JSON backup import/export persisted in `localStorage` with a `launch.ps1` PowerShell launcher.
+
 ---
 
 ### 3. ðŸ“ˆ Quantitative Analytics & Desktop Automation
@@ -315,6 +323,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built `FoldTelemetryEngine` combining `Sensor.TYPE_HINGE_ANGLE`, `TYPE_LINEAR_ACCELERATION`, `WindowInfoTracker` `FoldingFeature`, live GPS, and a Chicago 3D Demo Cruise mode.
   - Implemented 3 custom 3D map themes (`Neo-Tokyo 3D`, `Obsidian & Gold`, `Stealth Radar`), 5 vector navigation cursors (`CursorBitmapFactory`), Nominatim geocoding + OSRM driving route client (`RoutingClient`), and `FoldHudOverlayService` floating speed/heading/G-force HUD.
   - Automated out-of-Drive Gradle builds and APK artifact staging via `Invoke-FoldNavBuild.ps1`.
+
+#### [FoldDeck: Foldable Half-Screen Laptop Keyboard & Trackpad IME](https://github.com/Chammin00/folddeck)
+* **Category:** Foldable Android System IME & Half-Screen Keyboard Deck
+* **Tech Stack:** `Kotlin` `Jetpack Compose` `Android InputMethodService` `Jetpack WindowManager` `Hinge Angle Sensor` `JUnit 4` `PowerShell 7`
+* **Overview:** Native Kotlin Android Input Method Service (IME) and Compose setup suite that turns the bottom 50% of an unfolded foldable display or Flex Laptop posture into a laptop-style keyboard with a cursor trackpad deck while compacting automatically on Cover Screens.
+* **Key Architecture & Interview Highlights:**
+  - Engineered the pure `computeFoldableHalfScreenKeyboard` geometry function (`FoldableKeyboardLayout.kt`) and reusable `FoldableHalfScreenScaffold` Compose layout verified with JUnit 4 unit tests (`FoldableKeyboardLayoutTest.kt`).
+  - Implemented `FoldDeckImeService` listening to `Sensor.TYPE_HINGE_ANGLE` with a laptop utility bar, dedicated numbers row, QWERTY/symbol layers, and integrated cursor trackpad deck while keeping the active app visible above the fold.
+  - Automated unit test execution and R8-minified APK builds out of Drive via `Invoke-FoldDeckBuild.ps1`.
 
 ---
 
