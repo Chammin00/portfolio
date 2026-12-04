@@ -375,6 +375,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built-in Pomodoro focus clock, real-time stream scratchpad with timestamps, and interactive L.O.C. (Latency, Operational Overhead, Cost) calculator.
   - Automated daily study watchtimes via `Schedule-WatchSessions.ps1` and direct 1-click launch links to local simulation suites.
 
+#### [Antigravity 3D Certification & Training Studio](https://github.com/Chammin00/training-and-certs)
+* **Category:** Walkable 3D Certification Palace & Multi-OS Lab Workbench
+* **Tech Stack:** `Three.js` `WebGL` `Python 3.12` `JavaScript (ES6+)` `Tailwind CSS` `High-Gloss Lacquer Optics` `PowerShell 7`
+* **Overview:** Walkable Three.js 3D certification and training studio uniting 7 themed technical wings (RHCSA EX200, CompTIA Security+ SY0-701, AWS CLF-C02/SAA, OpenShift EX280 & Docker, Bash/PowerShell 7 Scripting, Cyber/SOC Ops, and Cert HQ/Azure/AI) with live interactive terminals, timed mock exams, PBQ labs, and study guides.
+* **Key Architecture & Interview Highlights:**
+  - Built a 3D Three.js palace (`cert_studio_scene.js`, `cert_studio_engine.js`, `cert_studio_catalog.js`) featuring a central Rotunda Command Hub, 7 themed wings with procedural CanvasTexture exhibits, Director Cam presets (`0–7`, `9`), Grand Tour mode, and 1st/3rd-person `WASD` navigation.
+  - Engineered an interactive workbench (`cert_studio_labs.js`) supporting 6 multi-OS terminal profiles (`rhel`, `powershell`, `openshift`, `aws`, `secops`, `azure_ai`), timed multi-track exams, Security+ PBQ labs, Ports/Acronyms/3D flashcard drills, and a 51KB dual-shell command vault.
+  - Backed by a local Python REST server (`cert_studio_server.py` on port `8890`) for live project discovery, Markdown study doc reading, app launching, XP/quest persistence, and PowerShell automation (`Start-CertStudio.ps1`).
+
 ---
 
 ## ðŸ’¼ Enterprise Career Track Record

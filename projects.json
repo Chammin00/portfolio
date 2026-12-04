@@ -1044,5 +1044,31 @@
             "action": "Developed ShellDeck in pure ES6 JavaScript and CSS with 35 paired commands across 8 sysadmin domains, 4 multi-step playbooks, risk classification badges, keyboard-first copy shortcuts, and localStorage-backed custom snippet sync.",
             "result": "Delivered an instant-loading offline workstation tool enabling one-keystroke parameterized command copying across Linux and PowerShell."
         }
+    },
+    {
+        "id": "training-and-certs",
+        "title": "Antigravity 3D Certification & Training Studio",
+        "category": "edtech",
+        "categoryLabel": "EdTech & Cert Simulators",
+        "badge": "Production-Ready",
+        "type": "Walkable 3D Certification Palace & Multi-OS Lab Workbench",
+        "description": "Walkable Three.js 3D certification and training palace uniting 7 themed wings (RHCSA EX200, CompTIA Security+ SY0-701, AWS Cloud, OpenShift EX280 & Docker, Bash/PowerShell 7, Cyber/SOC Ops, and Cert HQ/Azure/AI) with live multi-OS terminals, timed exams, PBQ labs, and study doc readers.",
+        "techStack": [
+            "Three.js",
+            "WebGL",
+            "Python 3.12",
+            "JavaScript (ES6+)",
+            "Tailwind CSS",
+            "High-Gloss Lacquer Optics",
+            "PowerShell 7"
+        ],
+        "architecture": "Modular Three.js spatial hub (cert_studio_scene.js, cert_studio_engine.js, cert_studio_catalog.js) paired with an interactive workbench (cert_studio_labs.js) and a local Python REST backend (cert_studio_server.py on port 8890) providing workspace project scanning, study guide streaming (/api/doc), XP/quest progress persistence, and Start-CertStudio.ps1 launch automation.",
+        "businessImpact": "Consolidates scattered certification study guides, terminal simulators, PBQ labs, and mock exams across Linux, Cloud, Containers, and Security into a single interactive 3D training environment.",
+        "interviewStar": {
+            "situation": "Preparing simultaneously across Red Hat RHCSA/OpenShift, CompTIA Security+, AWS, and dual-shell scripting required jumping between disconnected Markdown guides, web simulators, and separate local folders.",
+            "task": "Architect a unified 3D spatial certification studio that maps every training workspace into walkable themed wings backed by live multi-OS terminal grading, timed exams, and persistent XP progress.",
+            "action": "Built a 7-wing Three.js palace with Director Cam presets and 1st/3rd-person navigation, implemented 6 terminal profiles, PBQ/flashcard drills, and timed exam banks in cert_studio_labs.js, and connected it to cert_studio_server.py for live doc reading and progress tracking.",
+            "result": "Unified all certification labs, mock exams, command vaults, and study guides into an interactive 3D studio with persistent quest grading and one-command PowerShell startup."
+        }
     }
 ]
