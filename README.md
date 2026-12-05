@@ -164,6 +164,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Streams live telemetry to an interactive 3D Web Studio, *Court Hero* rhythm dribble game, and *Math Grab* hand-tracking game alongside WASD keyboard, Air Mouse pinch-click, OSC UDP (`127.0.0.1:9000`), and optional ViGEmBus Xbox 360 gamepad emulators.
   - Isolates `.venv` under `%LOCALAPPDATA%` via `Invoke-Setup.ps1` to prevent Google Drive sync lock contention and includes 7 `pytest` unit/integration suites.
 
+#### [Dell DLm AI Support Agent: Mainframe Storage Diagnostics & Grounded Tool Loop](https://github.com/Chammin00/dlm-ai-agent)
+* **Category:** Enterprise Mainframe Storage AI Agent & Anti-Hallucination Retrieval
+* **Tech Stack:** `Python 3.12` `Google Gemini REST` `Ollama` `Deterministic Tool Calling` `JSON / CSV Knowledge Base` `Eval Suite`
+* **Overview:** Grounded technical support AI agent for Dell Disk Library for mainframe (`DLm 5.5` `DLm8500`/`DLm2500` and `DLm 7.0` `DLm8700`/`DLm2700`) combining extracted system message datasets with deterministic lookup tools and dual Gemini/Ollama inference.
+* **Key Architecture & Interview Highlights:**
+  - Extracted official Dell DLm PDFs into structured datasets (`dlm_messages.json` with 1,764 DLm 7.0 messages, `dlm_errors_and_warnings.json` with 1,305 codes, `dlm_5_5_messages.json`, `dlm_connectemc_and_alerts.json`, and `dlm_certificate_kbs.json`).
+  - Built 4 deterministic Python tools in `agent/tools.py` (`lookup_dlm_code`, `search_dlm_messages`, `search_certificate_guidance`, `check_connectemc_and_alerts`) so adjacent error codes (`DLm0517E` vs `DLm0516E`) and obsolete KB warnings (`KB 000050140`) are never hallucinated.
+  - Supports both cloud Gemini (`gemini-2.5-flash`) and offline local Ollama (`llama3.1`) tool-calling loops in `agent/dlm_agent.py`, verified by 7 automated tool and anti-hallucination eval cases in `tests/test_tools_and_evals.py`.
+
 ---
 
 ### 2. ðŸ›¡ï¸ Enterprise Cybersecurity & Systems Infrastructure
@@ -332,6 +341,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Engineered the pure `computeFoldableHalfScreenKeyboard` geometry function (`FoldableKeyboardLayout.kt`) and reusable `FoldableHalfScreenScaffold` Compose layout verified with JUnit 4 unit tests (`FoldableKeyboardLayoutTest.kt`).
   - Implemented `FoldDeckImeService` listening to `Sensor.TYPE_HINGE_ANGLE` with a laptop utility bar, dedicated numbers row, QWERTY/symbol layers, and integrated cursor trackpad deck while keeping the active app visible above the fold.
   - Automated unit test execution and R8-minified APK builds out of Drive via `Invoke-FoldDeckBuild.ps1`.
+
+#### [Strata Desktop: Reversible Windows 11 Shell Layer](https://github.com/Chammin00/strata-desktop)
+* **Category:** Reversible Desktop Shell, Native/Web Bridge & Workspace Sync
+* **Tech Stack:** `.NET 10` `WPF` `WebView2` `C#` `React 19` `TypeScript` `Vite 8` `PowerShell 7`
+* **Overview:** Reversible Windows 11 desktop shell layer built with `.NET 10` (WPF + WebView2) and React 19 + TypeScript, providing Sync Overlay and Replace modes with live Desktop, Start Menu, running-window, and telemetry sync.
+* **Key Architecture & Interview Highlights:**
+  - Coupled a native `.NET 10` WPF + `Microsoft.Web.WebView2` host (`MainWindow.xaml.cs`, `TogglePillWindow.xaml.cs`, `WindowsShellService.cs`, `WindowsSyncService.cs`, `IconCacheService.cs`) to a React 19 + TypeScript workspace and `Ctrl + K` command palette (`App.tsx`, `bridge.ts`).
+  - Engineered instant switching via `Ctrl + Alt + Space`, floating toggle pill, and system tray controls with automatic fail-safe restoration of the native Windows 11 taskbar and desktop icons on exit or crash.
+  - Automated out-of-Drive React + `.NET 10` compilation into `%LOCALAPPDATA%\StrataDesktop\app\Strata.exe` via `Build-Strata.ps1`.
 
 ---
 

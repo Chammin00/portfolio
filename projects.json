@@ -1070,5 +1070,57 @@
             "action": "Built a 7-wing Three.js palace with Director Cam presets and 1st/3rd-person navigation, implemented 6 terminal profiles, PBQ/flashcard drills, and timed exam banks in cert_studio_labs.js, and connected it to cert_studio_server.py for live doc reading and progress tracking.",
             "result": "Unified all certification labs, mock exams, command vaults, and study guides into an interactive 3D studio with persistent quest grading and one-command PowerShell startup."
         }
+    },
+    {
+        "id": "dlm-ai-agent",
+        "title": "Dell DLm AI Support Agent: Mainframe Storage Diagnostics & Grounded Tool Loop",
+        "category": "ai",
+        "categoryLabel": "AI & LLM Systems",
+        "badge": "Active Development",
+        "type": "Enterprise Storage AI Support Agent & Deterministic Tool Suite",
+        "description": "Grounded AI technical support agent for Dell Disk Library for mainframe (DLm 5.5 DLm8500/DLm2500 and DLm 7.0 DLm8700/DLm2700) pairing structured message/KB extraction pipelines with deterministic Python lookup tools across Gemini and local Ollama.",
+        "techStack": [
+            "Python 3.12",
+            "Google Gemini REST",
+            "Ollama",
+            "Deterministic Tool Calling",
+            "JSON / CSV Knowledge Base",
+            "Eval Suite"
+        ],
+        "architecture": "Two-layer extraction and grounded tool-calling pipeline: scripts/extract_dlm_messages.py and scripts/extract_dlm_5_5_and_certs.py convert official Dell DLm 5.5, DLm 7.0, and DLMDRD guides into structured JSON/CSV datasets (1,764 DLm 7.0 messages, 1,305 errors/warnings, ConnectEMC alert metadata, and certificate KBs), queried by 4 deterministic tools in agent/tools.py (lookup_dlm_code, search_dlm_messages, search_certificate_guidance, check_connectemc_and_alerts) wired into Gemini and Ollama loops in agent/dlm_agent.py.",
+        "businessImpact": "Accelerates mainframe virtual tape library incident triage with exact error code resolution, S1/S2/S3 ConnectEMC call-home detection, and strict anti-hallucination guardrails that flag obsolete certificate KBs.",
+        "interviewStar": {
+            "situation": "Mainframe virtual tape support engineers must rapidly triage DLm 5.5 and 7.0 error codes, ConnectEMC call-home alerts, and certificate failures where vector-only RAG or LLM memory can confuse adjacent codes.",
+            "task": "Build a strictly grounded AI support agent that resolves exact DLm/KMIP codes, symptom queries, and certificate guidance across both cloud Gemini and offline local Ollama without hallucinating commands.",
+            "action": "Extracted official Dell DLm 5.5, 7.0, and DLMDRD service guides into curated JSON/CSV knowledge bases, implemented 4 normalized deterministic lookup tools in agent/tools.py, wired dual Gemini/Ollama tool-calling loops, and wrote 7 eval checks in tests/test_tools_and_evals.py.",
+            "result": "Delivered a verified anti-hallucination DLm diagnostics agent supporting exact shorthand code normalization, ConnectEMC triage, and obsolete KB safety warnings."
+        }
+    },
+    {
+        "id": "strata-desktop",
+        "title": "Strata Desktop: Reversible Windows 11 Shell Layer",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Active Development",
+        "type": ".NET 10 WPF + WebView2 & React/TypeScript Desktop Shell",
+        "description": "Reversible Windows 11 desktop shell layer built with .NET 10 (WPF + WebView2) and React 19 + TypeScript, featuring Sync Overlay and Replace modes, live Desktop/Start Menu/window synchronization, Ctrl+K command palette, and fail-safe taskbar restoration.",
+        "techStack": [
+            ".NET 10",
+            "WPF",
+            "WebView2",
+            "C#",
+            "React 19",
+            "TypeScript",
+            "Vite 8",
+            "PowerShell 7"
+        ],
+        "architecture": "Hybrid native/web desktop shell pairing a .NET 10 WPF + Microsoft.Web.WebView2 host (MainWindow.xaml.cs, TogglePillWindow.xaml.cs, WindowsShellService.cs, WindowsSyncService.cs, IconCacheService.cs) with a React 19 + TypeScript UI (App.tsx, bridge.ts, types.ts), orchestrated out-of-Drive via Build-Strata.ps1 to %LOCALAPPDATA%\\StrataDesktop\\app\\Strata.exe with fail-safe native Windows 11 taskbar and desktop icon restoration.",
+        "businessImpact": "Provides a focused, reversible desktop workspace over Windows 11 with instant Ctrl+Alt+Space switching, live file/app/telemetry syncing, and zero permanent registry or shell damage.",
+        "interviewStar": {
+            "situation": "Custom Windows desktop replacements often permanently modify explorer shell settings or lack live synchronization with native Desktop files, Start Menu apps, and running windows.",
+            "task": "Architect a reversible Windows 11 shell layer offering both non-destructive Sync Overlay and full Replace modes with instant hotkey toggling and guaranteed native taskbar recovery.",
+            "action": "Built a .NET 10 WPF and WebView2 host with WindowsShellService, WindowsSyncService, IconCacheService, and a floating TogglePillWindow coupled to a React 19/TypeScript workspace and Ctrl+K app launcher, plus out-of-Drive compilation via Build-Strata.ps1.",
+            "result": "Delivered a reversible dual-mode desktop shell layer with live Windows 11 workspace sync, instant Ctrl+Alt+Space switching, and automatic fail-safe taskbar restoration."
+        }
     }
 ]
