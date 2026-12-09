@@ -213,6 +213,14 @@ Here are the key systems and applications actively in development, demonstrating
   - Built side-by-side Bash and PowerShell views with risk-level filtering (`Safe`, `Caution`, `Destructive`), expandable flag breakdowns, and keyboard-first shortcuts (`Ctrl+K`, `Enter` / `Shift+Enter` copy).
   - Supports custom `{{param}}` snippet creation, pinning, recent command history, and JSON backup import/export persisted in `localStorage` with a `launch.ps1` PowerShell launcher.
 
+#### [RAM Performance: Windows Memory & Commit Pressure Utility](https://github.com/Chammin00/ram-performance)
+* **Category:** Windows Systems Diagnostics & Memory Hygiene Automation
+* **Tech Stack:** `PowerShell 5.1 / 7+` `CmdletBinding (SupportsShouldProcess)` `CIM / Win32_OperatingSystem` `PSCustomObject`
+* **Overview:** Three-mode Windows memory diagnostic and cleanup utility (`Audit`, `Clean`, and `Watch`) that evaluates physical RAM and virtual commit pressure, flags single-process memory leak suspects, and safely terminates idle background apps with `-WhatIf` dry-run protection.
+* **Key Architecture & Interview Highlights:**
+  - Built `Get-SystemMemoryStatus`, `Get-TopMemoryConsumers`, `Get-MemoryLeakSuspects`, and `Stop-IdleBackgroundApps` in `Manage-RamPerformance.ps1` emitting typed `[PSCustomObject]` telemetry with protected process safeguards (`explorer`, `dwm`, `svchost`, browsers, terminals).
+  - Tracks before/after physical RAM and commit charge recovery alongside configurable continuous leak-threshold alerting (`Watch` mode).
+
 ---
 
 ### 3. ðŸ“ˆ Quantitative Analytics & Desktop Automation
@@ -351,6 +359,14 @@ Here are the key systems and applications actively in development, demonstrating
   - Engineered instant switching via `Ctrl + Alt + Space`, floating toggle pill, and system tray controls with automatic fail-safe restoration of the native Windows 11 taskbar and desktop icons on exit or crash.
   - Automated out-of-Drive React + `.NET 10` compilation into `%LOCALAPPDATA%\StrataDesktop\app\Strata.exe` via `Build-Strata.ps1`.
 
+#### [Xbox Dev Mode Toolkit: USB Prep, UWP Fetcher & Device Portal Deployer](https://github.com/Chammin00/xbox-dev-mode)
+* **Category:** Console Provisioning Automation & LAN Batch Deployment Suite
+* **Tech Stack:** `PowerShell 5.1 / 7+` `CmdletBinding` `Xbox Device Portal API` `GitHub Releases REST API` `NTFS ACLs`
+* **Overview:** Interactive PowerShell toolkit for Xbox Dev Mode provisioning that prepares external NTFS USB directory structures with `ALL APPLICATION PACKAGES` permissions, downloads latest GitHub UWP releases, and batch-uploads packages via the Xbox Device Portal REST API.
+* **Key Architecture & Interview Highlights:**
+  - Menu-driven orchestrator (`Start-XboxDevToolkit.ps1`) backed by declarative `config.json` manifests and modular scripts (`Initialize-XboxUsbDrive.ps1`, `Get-XboxDevPackages.ps1`, `Deploy-XboxDevPackages.ps1`).
+  - Automates `*S-1-15-2-1` NTFS permission assignment across 25+ staged game/save/BIOS folders alongside Device Portal connectivity verification and multi-package LAN sideloading.
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators
@@ -401,6 +417,22 @@ Here are the key systems and applications actively in development, demonstrating
   - Built a 3D Three.js palace (`cert_studio_scene.js`, `cert_studio_engine.js`, `cert_studio_catalog.js`) featuring a central Rotunda Command Hub, 7 themed wings with procedural CanvasTexture exhibits, Director Cam presets (`0–7`, `9`), Grand Tour mode, and 1st/3rd-person `WASD` navigation.
   - Engineered an interactive workbench (`cert_studio_labs.js`) supporting 6 multi-OS terminal profiles (`rhel`, `powershell`, `openshift`, `aws`, `secops`, `azure_ai`), timed multi-track exams, Security+ PBQ labs, Ports/Acronyms/3D flashcard drills, and a 51KB dual-shell command vault.
   - Backed by a local Python REST server (`cert_studio_server.py` on port `8890`) for live project discovery, Markdown study doc reading, app launching, XP/quest persistence, and PowerShell automation (`Start-CertStudio.ps1`).
+
+#### [Azure AI-103 + Microsoft Foundry & MCP Study Suite](https://github.com/Chammin00/azure-ai-103-study)
+* **Category:** Cloud AI Certification Curriculum & Keyless SDK Labs
+* **Tech Stack:** `Python 3.12` `Azure AI Projects SDK` `Microsoft Entra ID` `Microsoft Foundry` `OpenAI SDK` `FastMCP`
+* **Overview:** Structured 30-day preparation curriculum and hands-on Python lab repository for Microsoft Certified: Azure AI Apps and Agents Developer Associate (Exam AI-103), covering Microsoft Foundry architecture, keyless Entra ID authentication, hybrid RAG, and custom MCP servers.
+* **Key Architecture & Interview Highlights:**
+  - Organized a domain-weighted 30-day syllabus (`STUDY_TRACKER.md`) across all 5 official AI-103 domains alongside runnable Python labs (`labs/day-01/lab.py`) and `.env.example` templates.
+  - Implements production keyless authentication via `AIProjectClient` + `DefaultAzureCredential` and least-privilege RBAC drills.
+
+#### [RHEL 10 RHCSA (EX200) 3D Quest Studio](https://github.com/Chammin00/el10-rhcsa-3d-studio)
+* **Category:** Walkable 3D Linux Certification Lab & Timed EX200 Simulator
+* **Tech Stack:** `Three.js` `xterm.js` `WebGL / GLSL` `WebXR` `Web Audio API` `Docker / Vercel`
+* **Overview:** Client-side walkable 3D Red Hat Enterprise Linux 10 (EX200) certification lab and 300-point timed exam simulator combining a 4-wing Grand Rotunda, 10-module Lecture Hall, and interactive `xterm.js` RHEL 10 shell verifier with zero backend dependencies.
+* **Key Architecture & Interview Highlights:**
+  - Built a walkable 4-wing 3D Grand Rotunda with animated GLSL Stargate portals (`js/studio_scene.js`), skeletal 3D avatar controls, WebXR/gamepad support, and a 10-module EX200 curriculum (`js/lecture_hall.js`).
+  - Engineered a split-screen `xterm.js` RHEL 10 terminal verifier (`js/terminal_engine.js`, `js/rhel10_xterm.js`) and 300-point timed exam simulator deployable statically to Vercel or Docker/Nginx.
 
 ---
 

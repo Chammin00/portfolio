@@ -1122,5 +1122,102 @@
             "action": "Built a .NET 10 WPF and WebView2 host with WindowsShellService, WindowsSyncService, IconCacheService, and a floating TogglePillWindow coupled to a React 19/TypeScript workspace and Ctrl+K app launcher, plus out-of-Drive compilation via Build-Strata.ps1.",
             "result": "Delivered a reversible dual-mode desktop shell layer with live Windows 11 workspace sync, instant Ctrl+Alt+Space switching, and automatic fail-safe taskbar restoration."
         }
+    },
+    {
+        "id": "ram-performance",
+        "title": "RAM Performance: Windows Memory & Commit Pressure Utility",
+        "category": "security",
+        "categoryLabel": "Cybersecurity & Systems",
+        "badge": "Deployable",
+        "type": "PowerShell Systems Diagnostics & Memory Hygiene Tool",
+        "description": "Three-mode PowerShell 5.1/7+ Windows memory diagnostic and cleanup tool (Audit, Clean, Watch) that monitors physical RAM and virtual commit charge, flags high-private-memory leak suspects, and safely stops idle background apps with -WhatIf support.",
+        "techStack": [
+            "PowerShell 5.1 / 7+",
+            "CmdletBinding",
+            "CIM / Win32_OperatingSystem",
+            "PSCustomObject"
+        ],
+        "architecture": "Modular PowerShell script (Manage-RamPerformance.ps1) exposing Get-SystemMemoryStatus, Get-TopMemoryConsumers, Get-MemoryLeakSuspects, and Stop-IdleBackgroundApps with SupportsShouldProcess (-WhatIf) and an explicit ProtectedProcesses allowlist.",
+        "businessImpact": "Prevents virtual commit exhaustion and identifies runaway background memory leaks across developer workstations without third-party agents.",
+        "interviewStar": {
+            "situation": "Long-running Windows engineering workstations accumulate virtual commit pressure and silent background app memory leaks that degrade IDE and VM responsiveness.",
+            "task": "Build a safe, zero-dependency PowerShell utility to audit RAM/commit health, pinpoint leak suspects, and reclaim memory without risking critical OS or active dev processes.",
+            "action": "Engineered Manage-RamPerformance.ps1 with Audit, Clean (-WhatIf), and Watch modes, grouped per-process WorkingSet64/PrivateMemorySize64 aggregation, and protected process guardrails.",
+            "result": "Delivered an instant workstation memory audit and safe cleanup workflow reporting exact before/after physical RAM and commit charge recovery."
+        }
+    },
+    {
+        "id": "xbox-dev-mode",
+        "title": "Xbox Dev Mode Toolkit: USB Prep, UWP Fetcher & Device Portal Deployer",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Deployable",
+        "type": "PowerShell Console Provisioning & LAN Batch Deployment Suite",
+        "description": "End-to-end PowerShell toolkit for Xbox Dev Mode provisioning that formats external NTFS USB folder trees with ALL APPLICATION PACKAGES permissions, downloads latest GitHub UWP releases, and batch-uploads packages via the Xbox Device Portal REST API.",
+        "techStack": [
+            "PowerShell 5.1 / 7+",
+            "CmdletBinding",
+            "Xbox Device Portal API",
+            "GitHub Releases REST API",
+            "NTFS ACLs"
+        ],
+        "architecture": "Menu-driven orchestrator (Start-XboxDevToolkit.ps1) backed by config.json and three modular scripts: Initialize-XboxUsbDrive.ps1 (USB folder tree & *S-1-15-2-1 NTFS ACL setup), Get-XboxDevPackages.ps1 (GitHub release asset resolution), and Deploy-XboxDevPackages.ps1 (Device Portal connectivity testing and batch sideloading).",
+        "businessImpact": "Eliminates manual USB NTFS permission misconfigurations and repetitive browser sideloading when provisioning Xbox Dev Mode consoles.",
+        "interviewStar": {
+            "situation": "Setting up an Xbox Dev Mode console requires configuring obscure ALL APPLICATION PACKAGES NTFS permissions on external storage and manually hunting/uploading multiple UWP packages over the Device Portal.",
+            "task": "Automate external USB drive preparation, GitHub UWP release fetching, and LAN Device Portal batch deployment in a single interactive PowerShell toolkit.",
+            "action": "Built Start-XboxDevToolkit.ps1 alongside Initialize-XboxUsbDrive.ps1, Get-XboxDevPackages.ps1, and Deploy-XboxDevPackages.ps1 driven by a declarative config.json package manifest.",
+            "result": "Reduced full Xbox Dev Mode USB and app provisioning from manual multi-step setup to a repeatable menu-driven PowerShell workflow."
+        }
+    },
+    {
+        "id": "azure-ai-103-study",
+        "title": "Azure AI-103 + Microsoft Foundry & MCP Study Suite",
+        "category": "edtech",
+        "categoryLabel": "EdTech & Cert Simulators",
+        "badge": "Active Development",
+        "type": "30-Day Certification Curriculum & Microsoft Foundry Python Labs",
+        "description": "Structured 30-day preparation curriculum and hands-on Python lab suite for Microsoft Certified: Azure AI Apps and Agents Developer Associate (Exam AI-103), covering Microsoft Foundry, keyless Entra ID auth, RAG, and custom MCP servers.",
+        "techStack": [
+            "Python 3.12",
+            "Azure AI Projects SDK",
+            "Microsoft Entra ID",
+            "Microsoft Foundry",
+            "OpenAI SDK",
+            "FastMCP"
+        ],
+        "architecture": "Pairs a domain-weighted 30-day study tracker (STUDY_TRACKER.md across all 5 AI-103 exam domains) with hands-on Python labs (labs/day-01/lab.py) demonstrating keyless AIProjectClient + DefaultAzureCredential authentication, .env.example templates, and exam-style scenario drills.",
+        "businessImpact": "Builds production-aligned Azure AI and Model Context Protocol engineering skills using least-privilege Managed Identity patterns instead of static API keys.",
+        "interviewStar": {
+            "situation": "Preparing for Exam AI-103 requires hands-on mastery of Microsoft Foundry governance, keyless Entra ID authentication, hybrid RAG, and agentic MCP integrations.",
+            "task": "Create a structured daily study curriculum paired with runnable Python SDK labs and exam-style architecture drills.",
+            "action": "Authored a 30-day STUDY_TRACKER.md mapped to all five official AI-103 domains and built Day 01 keyless authentication labs using azure-ai-projects and DefaultAzureCredential.",
+            "result": "Established a repeatable daily engineering study pipeline connecting Microsoft Foundry SDK patterns directly to certification readiness."
+        }
+    },
+    {
+        "id": "el10-rhcsa-3d-studio",
+        "title": "RHEL 10 RHCSA (EX200) 3D Quest Studio",
+        "category": "edtech",
+        "categoryLabel": "EdTech & Cert Simulators",
+        "badge": "Production-Ready",
+        "type": "Walkable 3D Linux Certification Lab & Timed EX200 Simulator",
+        "description": "Client-side walkable 3D Red Hat Enterprise Linux 10 (EX200) certification lab and timed 300-point exam simulator built with Three.js, xterm.js, WebXR, and Web Audio API with zero backend dependencies.",
+        "techStack": [
+            "Three.js",
+            "xterm.js",
+            "WebGL / GLSL",
+            "WebXR",
+            "Web Audio API",
+            "Docker / Vercel"
+        ],
+        "architecture": "Pure static ES architecture combining a walkable 4-wing 3D Grand Rotunda and GLSL Stargate subject portals (js/studio_scene.js) with a 10-module lecture hall (js/lecture_hall.js), split-screen xterm.js RHEL 10 shell verifier (js/terminal_engine.js, js/rhel10_xterm.js), and optional server-verified licensing (/api/verify-license).",
+        "businessImpact": "Delivers a browser-hosted, zero-VM 3D RHCSA EX200 practice lab and 300-point timed exam simulator deployable statically to Vercel or Docker/Nginx.",
+        "interviewStar": {
+            "situation": "Linux learners preparing for RHEL 10 RHCSA EX200 often lack local multi-VM labs or engaging interactive feedback for storage, SELinux, firewalld, and rd.break recovery tasks.",
+            "task": "Build a zero-backend browser 3D studio uniting structured lectures, guided terminal labs, and a 300-point timed EX200 simulator.",
+            "action": "Engineered a Three.js 4-wing Rotunda with skeletal avatar navigation, GLSL portals, a 10-module Lecture Hall, and an interactive xterm.js RHEL 10 command parser and automated verifier.",
+            "result": "Shipped a deployable RHEL 10 EX200 3D training studio with 300-point automated grading, WebXR/gamepad support, and Vercel/Docker packaging."
+        }
     }
 ]
