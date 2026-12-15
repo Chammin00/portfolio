@@ -1219,5 +1219,30 @@
             "action": "Engineered a Three.js 4-wing Rotunda with skeletal avatar navigation, GLSL portals, a 10-module Lecture Hall, and an interactive xterm.js RHEL 10 command parser and automated verifier.",
             "result": "Shipped a deployable RHEL 10 EX200 3D training studio with 300-point automated grading, WebXR/gamepad support, and Vercel/Docker packaging."
         }
+    },
+    {
+        "id": "learning-studio",
+        "title": "Grand 3D Learning Studio: 7-Wing Certification & Study Workspace",
+        "category": "edtech",
+        "categoryLabel": "EdTech & Cert Simulators",
+        "badge": "Production-Ready",
+        "type": "Walkable 3D Art Deco Certification Studio & Neural TTS Study Suite",
+        "description": "Interactive Three.js Art Deco 3D certification and study workspace spanning 7 tracks (PowerShell, Linux Bash, RHCSA 10, AWS SAA-C03, CompTIA Security+, SQL Mastery, and GitHub Certs) with interactive terminal labs, white-paper readers, 2D Focus mode, and a neural voice-over server.",
+        "techStack": [
+            "Three.js (r128)",
+            "WebGL / GLTF",
+            "JavaScript (ES6+)",
+            "Python 3.12",
+            "Edge-TTS / pyttsx3",
+            "PowerShell 7"
+        ],
+        "architecture": "Pairs a Three.js r128 Grand Art Deco Rotunda and 7-wing 3D study space (js/scene_lobby.js, js/scene_rooms.js, js/lobby_replica_scene.js, js/capsule_physics_guard.js, js/unified_input_controller.js) with interactive terminal labs (js/terminals.js), a Study Workspace (js/workspace.js), curriculum/exam banks (js/curriculum/), and a Python HTTP + /api/tts server (studio_server.py on port 8890) using isolated edge-tts subprocesses with SHA-256 disk caching and offline pyttsx3 WAV fallback.",
+        "businessImpact": "Unifies multi-domain technical certification prep across PowerShell, Linux/RHCSA, AWS, Security+, SQL, and GitHub with offline neural audio narration, live sandboxes, and persistent readiness tracking.",
+        "interviewStar": {
+            "situation": "Studying across multiple technical certifications (PowerShell, Linux/RHCSA, AWS SAA-C03, CompTIA Security+, SQL, and GitHub) requires juggling disconnected question banks, whitepapers, and terminal practice tools without integrated audio narration.",
+            "task": "Build an immersive 3D study workspace and neural voice-over server combining 7 structured certification tracks, interactive terminal sandboxes, whitepaper matching tools, and persistent XP/notes tracking.",
+            "action": "Engineered a Three.js Art Deco 7-wing studio with GLTF models, capsule collision protection, 2D Focus mode, domain-tagged exam banks, and studio_server.py exposing cached edge-tts synthesis with automatic pyttsx3 offline fallback.",
+            "result": "Delivered a unified 7-wing 3D certification workspace with interactive terminal labs, whitepaper readers, daily quests, and reliable local neural voice-over playback."
+        }
     }
 ]

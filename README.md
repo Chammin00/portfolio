@@ -434,6 +434,14 @@ Here are the key systems and applications actively in development, demonstrating
   - Built a walkable 4-wing 3D Grand Rotunda with animated GLSL Stargate portals (`js/studio_scene.js`), skeletal 3D avatar controls, WebXR/gamepad support, and a 10-module EX200 curriculum (`js/lecture_hall.js`).
   - Engineered a split-screen `xterm.js` RHEL 10 terminal verifier (`js/terminal_engine.js`, `js/rhel10_xterm.js`) and 300-point timed exam simulator deployable statically to Vercel or Docker/Nginx.
 
+#### [Grand 3D Learning Studio: 7-Wing Certification & Study Workspace](https://github.com/Chammin00/learning-studio)
+* **Category:** Walkable 3D Art Deco Certification Studio & Neural TTS Study Suite
+* **Tech Stack:** `Three.js (r128)` `WebGL / GLTF` `JavaScript (ES6+)` `Python 3.12` `Edge-TTS / pyttsx3` `PowerShell 7`
+* **Overview:** Interactive Three.js Art Deco 3D learning studio uniting 7 certification wings (PowerShell, Linux Bash, RHCSA 10, AWS SAA-C03, CompTIA Security+, SQL Mastery, and GitHub Certs) with interactive terminal labs, white-paper readers, 2D Focus mode, and a neural voice-over server.
+* **Key Architecture & Interview Highlights:**
+  - Engineered a Grand Art Deco Rotunda and multi-wing 3D environment (`js/scene_lobby.js`, `js/scene_rooms.js`, `js/lobby_replica_scene.js`) with GLTF models (`RobotExpressive.glb`, `PrimaryIonDrive.glb`), capsule collision guard (`js/capsule_physics_guard.js`), unified keyboard/multi-touch controls (`js/unified_input_controller.js`), and `localStorage` XP/notes persistence (`js/curriculum/index.js`).
+  - Integrated domain-tagged question banks (`aws_saa_bank.js`, `comptia_sec_bank.js`, `rhcsa_labs_bank.js`), standalone SAA-C03 whitepaper reader & matching tools (`tools/`), and a Python HTTP + `/api/tts` server (`studio_server.py` on port `8890`) running `edge-tts` in isolated subprocesses with SHA-256 disk caching and offline `pyttsx3` fallback.
+
 ---
 
 ## ðŸ’¼ Enterprise Career Track Record
