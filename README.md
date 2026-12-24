@@ -173,6 +173,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built 4 deterministic Python tools in `agent/tools.py` (`lookup_dlm_code`, `search_dlm_messages`, `search_certificate_guidance`, `check_connectemc_and_alerts`) so adjacent error codes (`DLm0517E` vs `DLm0516E`) and obsolete KB warnings (`KB 000050140`) are never hallucinated.
   - Supports both cloud Gemini (`gemini-2.5-flash`) and offline local Ollama (`llama3.1`) tool-calling loops in `agent/dlm_agent.py`, verified by 7 automated tool and anti-hallucination eval cases in `tests/test_tools_and_evals.py`.
 
+#### [AirPulse: Fitbit Air Health Connect & Gemini AI Coach](https://github.com/Chammin00/airpulse-fitbit-air)
+* **Category:** Wearable Biometric Telemetry, Autonomic Scoring & Mobile AI Coach
+* **Tech Stack:** `Kotlin` `Jetpack Compose` `Material 3` `Android Health Connect SDK` `Gemini 2.5 Flash REST` `AppWidgets` `Coroutines`
+* **Overview:** Native Android Health Connect companion for Google Fitbit Air wearables featuring 5 Jetpack Compose telemetry screens (`Today`, `Trends`, `Sleep`, `Coach`, `Studio`), physiological recovery/strain/bio-battery scoring, home screen widgets, and a Gemini 2.5 Flash AI health coach.
+* **Key Architecture & Interview Highlights:**
+  - Built `HealthConnectManager.kt` on `androidx.health.connect:connect-client` (`1.1.0-alpha11`) to ingest Heart Rate, Resting HR, HRV (RMSSD), SpO2, Sleep stages, Steps, Active Calories, and Exercise sessions alongside an interactive Demo Mode.
+  - Engineered `ScoringEngine.kt` to compute 7-day rolling HRV/RHR personal baselines, HRV Z-score autonomic traffic-light calls (`PUSH`, `BUILD`, `RESTORE`), weighted Recovery & Strain (`0–21`) scores, Bio-Battery charge, and Circadian scheduling.
+  - Integrated `GeminiCoachClient.kt` (`gemini-2.5-flash`), `4x2`/`2x2` home screen AppWidgets, lock-screen telemetry notifications, and out-of-Drive Gradle caching (`%LOCALAPPDATA%\AirPulseGradleBuild`).
+
 ---
 
 ### 2. ðŸ›¡ï¸ Enterprise Cybersecurity & Systems Infrastructure
@@ -366,6 +375,15 @@ Here are the key systems and applications actively in development, demonstrating
 * **Key Architecture & Interview Highlights:**
   - Menu-driven orchestrator (`Start-XboxDevToolkit.ps1`) backed by declarative `config.json` manifests and modular scripts (`Initialize-XboxUsbDrive.ps1`, `Get-XboxDevPackages.ps1`, `Deploy-XboxDevPackages.ps1`).
   - Automates `*S-1-15-2-1` NTFS permission assignment across 25+ staged game/save/BIOS folders alongside Device Portal connectivity verification and multi-package LAN sideloading.
+
+#### [ROG Ally Customization & Tri-Device LAN Sync Suite](https://github.com/Chammin00/rog-ally)
+* **Category:** Handheld Windows Provisioning, OpenSSH Automation & Tri-Device Sync
+* **Tech Stack:** `PowerShell 5.1 / 7+` `Windows OpenSSH` `Syncthing` `G-Helper` `Ludusavi` `Robocopy` `Windows Firewall`
+* **Overview:** Unified four-phase PowerShell automation toolkit connecting a host Windows PC, ASUS ROG Ally handheld (`Windows 11`), and Galaxy Z Fold 6 over direct local LAN for headless SSH deployment, Windows debloating, Syncthing game-save/emulation replication, and portable Antigravity skill/rule syncing.
+* **Key Architecture & Interview Highlights:**
+  - Automated Phase 1 bootstrap (`RUN-ON-ALLY.bat` / `01-Bootstrap-RogAlly.ps1`) to switch Wi-Fi profiles to `Private`, install OpenSSH Server (`sshd`), lock TCP port 22 to `LocalSubnet`, and configure `administrators_authorized_keys` ACLs.
+  - Engineered remote SSH orchestration (`Invoke-AllyRemote.ps1`) with mDNS discovery (`Chamasus.local`) to push and execute `02-Customize-RogAlly.ps1` (debloat, G-Helper, Playnite, PowerToys, Syncthing, Ludusavi) alongside `03-Setup-HostPC.ps1` and `04-Finish-SyncthingAndImport.ps1`.
+  - Built `Sync-AntigravityConfig.ps1` using `robocopy` to mirror portable `skills` and `rules` across machines while explicitly excluding keys, tokens, secrets, and `.env*` files.
 
 ---
 

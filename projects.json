@@ -1244,5 +1244,57 @@
             "action": "Engineered a Three.js Art Deco 7-wing studio with GLTF models, capsule collision protection, 2D Focus mode, domain-tagged exam banks, and studio_server.py exposing cached edge-tts synthesis with automatic pyttsx3 offline fallback.",
             "result": "Delivered a unified 7-wing 3D certification workspace with interactive terminal labs, whitepaper readers, daily quests, and reliable local neural voice-over playback."
         }
+    },
+    {
+        "id": "airpulse-fitbit-air",
+        "title": "AirPulse: Fitbit Air Health Connect & Gemini AI Coach",
+        "category": "ai",
+        "categoryLabel": "AI & LLM Systems",
+        "badge": "Active Development",
+        "type": "Android Wearable Biometric Telemetry & Gemini AI Coach",
+        "description": "Native Kotlin and Jetpack Compose Android companion for Google Fitbit Air wearables integrating Android Health Connect telemetry, 7-day HRV Z-score autonomic readiness scoring, 4x2/2x2 home screen widgets, and a Gemini 2.5 Flash AI coach.",
+        "techStack": [
+            "Kotlin",
+            "Jetpack Compose",
+            "Material 3",
+            "Health Connect SDK",
+            "Gemini 2.5 Flash REST",
+            "AppWidgets",
+            "Coroutines"
+        ],
+        "architecture": "Modular Android MVVM application pairing HealthConnectManager (reading Heart Rate, Resting HR, HRV RMSSD, SpO2, Sleep stages, Steps, Active Calories, and Exercise sessions) and ScoringEngine (7-day rolling baselines, HRV Z-score PUSH/BUILD/RESTORE autonomic calls, Strain 0-21, Bio-Battery, and Circadian schedule) with GeminiCoachClient (gemini-2.5-flash) and dual remote AppWidgets.",
+        "businessImpact": "Unifies wearable recovery readiness, circadian planning, and context-aware AI coaching in a zero-subscription native Android app with full offline Demo Mode and JSON telemetry export.",
+        "interviewStar": {
+            "situation": "Wearable health companions frequently lock autonomic readiness scores, HRV baseline trends, and personalized coaching behind recurring subscriptions or fragmented dashboards.",
+            "task": "Build a native Android Health Connect dashboard and AI coaching client that turns raw Fitbit Air vitals into actionable daily readiness, strain, and circadian guidance.",
+            "action": "Engineered a 5-tab Jetpack Compose app with HealthConnectManager, ScoringEngine for 7-day HRV/RHR Z-score modeling, GeminiCoachClient (gemini-2.5-flash) live context injection, and 4x2/2x2 home screen widgets.",
+            "result": "Delivered a responsive Android telemetry suite (compileSdk 35) with live Health Connect ingestion, interactive Demo Mode, and automated out-of-Drive Gradle caching."
+        }
+    },
+    {
+        "id": "rog-ally",
+        "title": "ROG Ally Customization & Tri-Device LAN Sync Suite",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Deployable",
+        "type": "Handheld Windows Provisioning, OpenSSH & Tri-Device Sync Toolkit",
+        "description": "Four-phase PowerShell automation suite linking a Windows host PC, ASUS ROG Ally handheld, and Galaxy Z Fold 6 over direct local LAN for OpenSSH bootstrapping, Windows 11 debloating, Syncthing game-save/emulation replication, and portable Antigravity config syncing.",
+        "techStack": [
+            "PowerShell 5.1 / 7+",
+            "Windows OpenSSH",
+            "Syncthing",
+            "G-Helper",
+            "Ludusavi",
+            "Robocopy",
+            "Windows Firewall"
+        ],
+        "architecture": "Phased provisioning pipeline combining RUN-ON-ALLY.bat and 01-Bootstrap-RogAlly.ps1 (Private Wi-Fi switch, OpenSSH Server setup, LocalSubnet firewall scoping, authorized_keys ACLs) with Invoke-AllyRemote.ps1 mDNS SSH orchestration, 02-Customize-RogAlly.ps1, 03-Setup-HostPC.ps1, 04-Finish-SyncthingAndImport.ps1, and Sync-AntigravityConfig.ps1.",
+        "businessImpact": "Eliminates hours of manual handheld Windows setup and keeps game saves, emulation libraries, screenshots, and Antigravity agent skills synchronized across three devices over local LAN without cloud dependency.",
+        "interviewStar": {
+            "situation": "Configuring a Windows gaming handheld alongside a primary workstation and foldable phone usually requires repetitive manual debloating, driver tweaks, and fragile cloud sync workarounds.",
+            "task": "Automate secure LAN-only SSH bootstrapping, handheld customization, and tri-device save/config synchronization using reproducible PowerShell scripts.",
+            "action": "Built a 4-phase PowerShell suite with scoped OpenSSH firewall rules, remote mDNS deployment via Invoke-AllyRemote.ps1, Syncthing/Ludusavi provisioning, and secret-excluding Robocopy sync for Antigravity skills and rules.",
+            "result": "Reduced full ROG Ally setup and tri-device sync pairing to a repeatable automated workflow with zero Tailscale or third-party cloud lock-in."
+        }
     }
 ]
