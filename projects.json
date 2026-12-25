@@ -1296,5 +1296,31 @@
             "action": "Built a 4-phase PowerShell suite with scoped OpenSSH firewall rules, remote mDNS deployment via Invoke-AllyRemote.ps1, Syncthing/Ludusavi provisioning, and secret-excluding Robocopy sync for Antigravity skills and rules.",
             "result": "Reduced full ROG Ally setup and tri-device sync pairing to a repeatable automated workflow with zero Tailscale or third-party cloud lock-in."
         }
+    },
+    {
+        "id": "tailscale",
+        "title": "Tailscale Mobile Command Center, Apollo Streaming & Chromebook SSH Suite",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Deployable",
+        "type": "Tailnet Private Web Hub, Game Streaming & Cross-Device SSH Suite",
+        "description": "Private Tailnet command center PWA, Apollo/Sunshine remote game streaming provisioner, and ChromeOS Crostini-to-Windows OpenSSH automation suite exposing hardware telemetry, remote PC controls, clipboard sync, local Ollama RAG notes, media streaming, and YouTube automation over Tailscale HTTPS.",
+        "techStack": [
+            "Node.js 24",
+            "Tailscale Serve",
+            "PowerShell 5.1",
+            "Bash",
+            "Windows OpenSSH",
+            "Apollo / Sunshine",
+            "Ollama RAG"
+        ],
+        "architecture": "Zero-dependency Node.js server (command-center/server.mjs) and multi-page PWA (index.html, launcher.html, ai.html, notes.html, media.html, youtube.html) exposed over private Tailscale HTTPS via Start-CommandCenter.ps1 and Register-CommandCenterStartup.ps1, paired with PowerShell Apollo/Sunshine streaming scripts (Install-ApolloHost.ps1, Enable-SunshineFirewall.ps1, Sync-SunshineSteamGames.ps1, Sync-SunshineXboxGames.ps1, Test-TailscaleStreaming.ps1) and Crostini-to-Windows OpenSSH setup scripts (chromebook/setup-chromebook.sh, chromebook/setup-windows-ssh.ps1, chromebook/add-chromebook-key.ps1).",
+        "businessImpact": "Provides zero-trust remote workstation control, private local LLM/RAG study access, and low-latency remote game streaming across foldables, handhelds, and Chromebooks without exposing public ports.",
+        "interviewStar": {
+            "situation": "Controlling a home workstation, streaming games, querying private study notes, and running terminal sessions from mobile devices and a Chromebook over 5G usually requires exposing risky public ports or relying on third-party remote-desktop SaaS.",
+            "task": "Build a private Tailnet-only web command center, automated Apollo/Sunshine game-streaming stack, and CGNAT-scoped OpenSSH bridge across Windows, Android, and ChromeOS.",
+            "action": "Built a zero-dependency Node.js Command Center PWA published via Tailscale Serve, automated Apollo installation, firewall rules, and Steam/Xbox game syncing in PowerShell, and added Crostini-to-Windows OpenSSH key provisioning restricted to 100.64.0.0/10.",
+            "result": "Delivered a unified private remote operations hub with hardware telemetry, local Ollama RAG, media range streaming, and low-latency Moonlight/Artemis streaming."
+        }
     }
 ]

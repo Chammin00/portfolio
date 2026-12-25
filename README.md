@@ -385,6 +385,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Engineered remote SSH orchestration (`Invoke-AllyRemote.ps1`) with mDNS discovery (`Chamasus.local`) to push and execute `02-Customize-RogAlly.ps1` (debloat, G-Helper, Playnite, PowerToys, Syncthing, Ludusavi) alongside `03-Setup-HostPC.ps1` and `04-Finish-SyncthingAndImport.ps1`.
   - Built `Sync-AntigravityConfig.ps1` using `robocopy` to mirror portable `skills` and `rules` across machines while explicitly excluding keys, tokens, secrets, and `.env*` files.
 
+#### [Tailscale Mobile Command Center, Apollo Streaming & Chromebook SSH Suite](https://github.com/Chammin00/tailscale)
+* **Category:** Private Tailnet Control Plane, Low-Latency Game Streaming & Local AI Hub
+* **Tech Stack:** `Node.js 24` `Tailscale Serve` `PowerShell 5.1` `Bash` `Windows OpenSSH` `Apollo / Sunshine` `Ollama RAG`
+* **Overview:** Private Tailnet command center PWA, Apollo/Sunshine remote game streaming provisioner, and ChromeOS Crostini-to-Windows OpenSSH automation suite exposing hardware telemetry, remote PC controls, clipboard sync, local Ollama RAG notes, media streaming, and YouTube automation over Tailscale HTTPS.
+* **Key Architecture & Interview Highlights:**
+  - Built a zero-dependency Node.js backend (`command-center/server.mjs`) and multi-page PWA (`index.html`, `launcher.html`, `ai.html`, `notes.html`, `media.html`, `youtube.html`) served over Tailscale Serve (`Start-CommandCenter.ps1`, `Register-CommandCenterStartup.ps1`).
+  - Automated Apollo host installation (`Install-ApolloHost.ps1`), Tailscale-scoped Sunshine/Apollo firewall rules (`Enable-SunshineFirewall.ps1`), Steam/Xbox library syncing (`Sync-SunshineSteamGames.ps1`, `Sync-SunshineXboxGames.ps1`), and peer DERP/direct latency diagnostics (`Test-TailscaleStreaming.ps1`).
+  - Engineered cross-device Crostini-to-Windows SSH onboarding (`chromebook/setup-chromebook.sh`, `chromebook/setup-windows-ssh.ps1`, `chromebook/add-chromebook-key.ps1`) locked to Tailscale CGNAT (`100.64.0.0/10`) on TCP port 22.
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators
