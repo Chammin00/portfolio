@@ -394,6 +394,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Automated Apollo host installation (`Install-ApolloHost.ps1`), Tailscale-scoped Sunshine/Apollo firewall rules (`Enable-SunshineFirewall.ps1`), Steam/Xbox library syncing (`Sync-SunshineSteamGames.ps1`, `Sync-SunshineXboxGames.ps1`), and peer DERP/direct latency diagnostics (`Test-TailscaleStreaming.ps1`).
   - Engineered cross-device Crostini-to-Windows SSH onboarding (`chromebook/setup-chromebook.sh`, `chromebook/setup-windows-ssh.ps1`, `chromebook/add-chromebook-key.ps1`) locked to Tailscale CGNAT (`100.64.0.0/10`) on TCP port 22.
 
+#### [TV Remotes: Multi-TV Web, PWA & Native Android Remote Deck](https://github.com/Chammin00/tv-remotes)
+* **Category:** Multi-Protocol Smart TV Control Plane & Android Hardware Deck
+* **Tech Stack:** `Node.js 24` `Vanilla ES Modules` `Kotlin` `Android WebView / AppWidget` `LG webOS SSAP` `ADB / dadb` `Roku ECP` `Wake-on-LAN`
+* **Overview:** Zero-dependency multi-TV remote control web app, installable PWA, and native Kotlin Android companion (`com.cham.tvremotes`) supporting LG webOS, Fire TV / Android TV (ADB), Roku, and Samsung Smart TVs with 1-click app launchers, touchpad/D-Pad controls, and subnet auto-discovery.
+* **Key Architecture & Interview Highlights:**
+  - Built a zero-dependency Node.js HTTP server (`server/index.js`) and modular protocol drivers (`drivers/webos.js`, `drivers/adb.js`, `drivers/roku.js`, `drivers/samsung.js`, `wol.js`) with concurrent `/24` LAN discovery (`server/discovery.js`) and persistent JSON device/snippet storage (`server/store.js`).
+  - Designed a dark anodized hardware-instrument PWA (`public/index.html`, `styles.css`, `app.js`) synced via `scripts/sync-android-assets.mjs` into a native Android WebView app (`MainActivity.kt`) with hardware volume key interception, voice input, Quick Settings `All TVs Off` tile (`QuickTiles.kt`), and a home-screen widget (`TvRemoteWidgetProvider.kt`).
+  - Supports 1-click launching across 9 streaming/gaming apps (`Xbox`, `Plex`, `DIRECTV`, `YouTube`, `Netflix`, `Amazon Luna`, `Twitch`, `Crunchyroll`, `Prime Video`), HDMI 1–4 input switching, Mirror/Multi View shortcuts, and Quick-Fill text chips.
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators

@@ -1322,5 +1322,32 @@
             "action": "Built a zero-dependency Node.js Command Center PWA published via Tailscale Serve, automated Apollo installation, firewall rules, and Steam/Xbox game syncing in PowerShell, and added Crostini-to-Windows OpenSSH key provisioning restricted to 100.64.0.0/10.",
             "result": "Delivered a unified private remote operations hub with hardware telemetry, local Ollama RAG, media range streaming, and low-latency Moonlight/Artemis streaming."
         }
+    },
+    {
+        "id": "tv-remotes",
+        "title": "TV Remotes: Multi-TV Web, PWA & Native Android Remote Deck",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Multi-Protocol Smart TV Web App, PWA & Kotlin Android Remote",
+        "description": "Zero-dependency multi-TV remote control web app, installable PWA, and native Kotlin Android app supporting LG webOS, Fire TV / Android TV (ADB), Roku, and Samsung Smart TVs with 1-click app launchers, touchpad/D-Pad controls, and subnet auto-discovery.",
+        "techStack": [
+            "Node.js 24",
+            "Vanilla ES Modules",
+            "Kotlin",
+            "Android WebView / AppWidget",
+            "LG webOS SSAP",
+            "ADB / dadb",
+            "Roku ECP",
+            "Wake-on-LAN"
+        ],
+        "architecture": "Zero-dependency Node.js ES module server (server/index.js) and protocol drivers (drivers/webos.js, drivers/adb.js, drivers/roku.js, drivers/samsung.js, wol.js, discovery.js) paired with a dark anodized hardware-instrument PWA (public/) synced via scripts/sync-android-assets.mjs into a Kotlin Android app (MainActivity.kt, QuickTiles.kt, TvRemoteWidgetProvider.kt, dadb).",
+        "businessImpact": "Replaces fragmented manufacturer TV apps and ad-filled mobile remotes with a unified, zero-dependency local LAN remote deck featuring 1-click app launches, Quick-Fill text chips, All-TVs-Off Quick Settings tile, and home-screen widget control.",
+        "interviewStar": {
+            "situation": "Managing multiple living-room and bedroom smart TVs across LG webOS and Fire TV / Android TV ecosystems required switching between separate vendor apps with slow pairing and clunky on-screen typing.",
+            "task": "Architect a fast, zero-dependency unified remote control deck that works identically from desktop browsers, mobile PWAs, and a native Android app with widget and Quick Settings integration.",
+            "action": "Built a Node.js HTTP server and native Kotlin Android counterpart implementing webOS SSAP WebSockets, ADB/dadb, Roku ECP, Samsung TV sockets, concurrent /24 subnet discovery, Wake-on-LAN, 9 one-click app launchers, and Quick-Fill text chips.",
+            "result": "Delivered a unified cross-platform TV control deck with sub-second app launching, hardware volume button mapping, an All TVs Off Quick Settings tile, and a persistent Android home-screen widget."
+        }
     }
 ]
