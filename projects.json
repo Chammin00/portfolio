@@ -1349,5 +1349,56 @@
             "action": "Built a Node.js HTTP server and native Kotlin Android counterpart implementing webOS SSAP WebSockets, ADB/dadb, Roku ECP, Samsung TV sockets, concurrent /24 subnet discovery, Wake-on-LAN, 9 one-click app launchers, and Quick-Fill text chips.",
             "result": "Delivered a unified cross-platform TV control deck with sub-second app launching, hardware volume button mapping, an All TVs Off Quick Settings tile, and a persistent Android home-screen widget."
         }
+    },
+    {
+        "id": "google-nest",
+        "title": "Google Nest Local Bridge: LAN Cast Controller & Voice Announcer",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Local Cast Control Plane, Voice Announcer & Automation Bridge",
+        "description": "Local FastAPI and pychromecast bridge for Nest Mini, Nest Home, and Nest Speakers offering LAN device discovery, gTTS voice announcements, local Ollama spoken responses, structured briefings, scene presets, and Google Home YAML routines.",
+        "techStack": [
+            "Python 3.12",
+            "FastAPI",
+            "Uvicorn",
+            "pychromecast",
+            "gTTS",
+            "httpx",
+            "Ollama",
+            "PowerShell 7"
+        ],
+        "architecture": "FastAPI server (server/app.py) backed by thread-safe NestController (server/nest_controller.py) using pychromecast LAN discovery, gTTS audio synthesis served over static /tts and /sounds endpoints, local Ollama spoken generation (/api/integrations/ollama), scene webhooks (/api/integrations/scene), Google Home Script Editor YAML routines, and out-of-Drive venv provisioning via Start-Nest-Bridge.ps1.",
+        "businessImpact": "Enables zero-fee, private LAN smart-speaker announcements, daily briefings, and local LLM voice responses across household Nest devices without external cloud voice APIs.",
+        "interviewStar": {
+            "situation": "Triggering spoken alerts, daily briefings, and local AI responses across Google Nest speakers from desktop automation scripts typically requires fragile cloud routines or recurring third-party TTS fees.",
+            "task": "Build a self-hosted LAN Cast controller and REST bridge that discovers Nest speakers, synthesizes speech locally, and integrates cleanly with Ollama, PowerShell scripts, and local webhooks.",
+            "action": "Engineered a FastAPI and pychromecast service (server/app.py, server/nest_controller.py) serving gTTS audio and local sound clips over LAN, added Ollama, briefing, and scene endpoints plus a web UI (public/index.html) and Google Home YAML routines, and isolated dependencies in %LOCALAPPDATA% via Start-Nest-Bridge.ps1.",
+            "result": "Delivered a local-first Nest speaker control plane supporting single-device or all-speaker announcements, volume/media controls, local LLM voice Q&A, and Tailscale Serve remote triggering."
+        }
+    },
+    {
+        "id": "dashboard-modify",
+        "title": "Dashboard Modify: Nocturne Atelier & Spatial Glass Theme Rollout Kit",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Deployable",
+        "type": "Cross-Project Design System Installer & Compliance Kit",
+        "description": "PowerShell rollout tool and dual-theme CSS/JS kit (nocturne-spatial-glass.css and nocturne-spatial-glass.js) delivering the Nocturne Atelier default aesthetic and live Spatial Glass switcher across 46 local project dashboards.",
+        "techStack": [
+            "PowerShell 5.1 / 7+",
+            "CmdletBinding",
+            "CSS3",
+            "Vanilla JavaScript",
+            "Markdown"
+        ],
+        "architecture": "Idempotent PowerShell injector (Install-NocturneTheme.ps1) implementing [CmdletBinding(SupportsShouldProcess)] to strip legacy theme tags, enforce data-dash-theme=\"nocturne\", update theme-color metadata, and deploy nocturne-spatial-glass.css alongside a zero-dependency localStorage theme toggle (nocturne-spatial-glass.js), tracked via reports/enhancement-scout-2026-12-26.md.",
+        "businessImpact": "Standardizes visual quality and eliminates dark-ops template drift across 46 web dashboards with one-command idempotent rollout and instant user theme switching.",
+        "interviewStar": {
+            "situation": "Maintaining consistent, non-generic glassmorphism styling across dozens of standalone HTML dashboards led to visual drift and repetitive manual head-tag edits.",
+            "task": "Create a unified Nocturne Atelier and Spatial Glass theme kit with an idempotent PowerShell installer that upgrades existing HTML dashboards cleanly.",
+            "action": "Built nocturne-spatial-glass.css and nocturne-spatial-glass.js with an accessible theme switcher persisted in localStorage, and wrote Install-NocturneTheme.ps1 to strip legacy injections and deploy updated assets across target HTML paths.",
+            "result": "Synchronized 46 project dashboards to the Nocturne Atelier + Spatial Glass baseline with zero drifted copies and documented five follow-up UX enhancements."
+        }
     }
 ]

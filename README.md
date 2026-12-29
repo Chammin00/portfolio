@@ -403,6 +403,23 @@ Here are the key systems and applications actively in development, demonstrating
   - Designed a dark anodized hardware-instrument PWA (`public/index.html`, `styles.css`, `app.js`) synced via `scripts/sync-android-assets.mjs` into a native Android WebView app (`MainActivity.kt`) with hardware volume key interception, voice input, Quick Settings `All TVs Off` tile (`QuickTiles.kt`), and a home-screen widget (`TvRemoteWidgetProvider.kt`).
   - Supports 1-click launching across 9 streaming/gaming apps (`Xbox`, `Plex`, `DIRECTV`, `YouTube`, `Netflix`, `Amazon Luna`, `Twitch`, `Crunchyroll`, `Prime Video`), HDMI 1–4 input switching, Mirror/Multi View shortcuts, and Quick-Fill text chips.
 
+#### [Google Nest Local Bridge: LAN Cast Controller & Voice Announcer](https://github.com/Chammin00/google-nest)
+* **Category:** Local Smart Speaker Control Plane & Voice Automation Bridge
+* **Tech Stack:** `Python 3.12` `FastAPI` `Uvicorn` `pychromecast` `gTTS` `httpx` `Ollama` `PowerShell 7` `YAML`
+* **Overview:** Zero-fee local Google Cast controller, gTTS voice announcer, and cross-project webhook bridge for Nest Mini, Nest Home, and Nest Speakers with an interactive web UI, local Ollama spoken Q&A, structured briefings, and Google Home Script Editor YAML routines.
+* **Key Architecture & Interview Highlights:**
+  - Built a FastAPI REST server (`server/app.py`) and thread-safe `NestController` (`server/nest_controller.py`) on `pychromecast` LAN discovery with `/api/speak`, `/api/volume`, `/api/media`, `/api/play`, `/api/sounds/play`, `/api/integrations/ollama`, `/api/integrations/briefing`, and `/api/integrations/scene`.
+  - Hosts generated `gTTS` audio and local sound clips directly over LAN (`/tts`, `/sounds`) via `Start-Nest-Bridge.ps1` with an isolated `%LOCALAPPDATA%\google-nest-bridge-venv` virtual environment to avoid Google Drive file-locking.
+  - Includes ready-to-paste Google Home Script Editor automations (`routines/google-home-routines.yaml`) for Morning Briefing, Gaming Mode, and Night Quiet Hours presets.
+
+#### [Dashboard Modify: Nocturne Atelier & Spatial Glass Theme Rollout Kit](https://github.com/Chammin00/dashboard-modify)
+* **Category:** Cross-Project Design System Installer & Compliance Kit
+* **Tech Stack:** `PowerShell 5.1 / 7+` `CmdletBinding` `CSS3` `Vanilla JavaScript` `Markdown`
+* **Overview:** Automated cross-workspace dashboard theme kit and PowerShell deployment script (`Install-NocturneTheme.ps1`) delivering the Nocturne Atelier default aesthetic and Spatial Glass live switcher across local web hubs.
+* **Key Architecture & Interview Highlights:**
+  - Built `Install-NocturneTheme.ps1` with `[CmdletBinding(SupportsShouldProcess)]` to strip legacy style injections idempotently, set `data-dash-theme="nocturne"`, update `theme-color` metadata, and inject `nocturne-spatial-glass.css` and `nocturne-spatial-glass.js`.
+  - Engineered a lightweight runtime switcher (`nocturne-spatial-glass.js`) persisting user theme selection (`nocturne` vs `spatial`) in `localStorage` across 46 synchronized project dashboards (`reports/enhancement-scout-2026-12-26.md`).
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators
