@@ -420,6 +420,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built `Install-NocturneTheme.ps1` with `[CmdletBinding(SupportsShouldProcess)]` to strip legacy style injections idempotently, set `data-dash-theme="nocturne"`, update `theme-color` metadata, and inject `nocturne-spatial-glass.css` and `nocturne-spatial-glass.js`.
   - Engineered a lightweight runtime switcher (`nocturne-spatial-glass.js`) persisting user theme selection (`nocturne` vs `spatial`) in `localStorage` across 46 synchronized project dashboards (`reports/enhancement-scout-2026-12-26.md`).
 
+#### [Tekken 8 Retro Stage Modding & 3D Pipeline](https://github.com/Chammin00/mod-tekken-8)
+* **Category:** Unreal Engine 5 Stage Modding, Blender 3D Generation & PowerShell Deployment
+* **Tech Stack:** `Python 3` `Blender Python (bpy / bmesh)` `Unreal Engine 5.2` `PowerShell 5.1 / 7+` `FBX / T3D` `retoc / texconv`
+* **Overview:** Automated Tekken 8 retro stage modding pipeline and PowerShell mod manager (`Manage-Tekken8-RetroMods.ps1`) transforming 6 Tekken 8 arenas into classic SEGA and Nintendo stages, including a full 3D *Streets of Rage 2: Wood Oak City* stage built headlessly in Blender.
+* **Key Architecture & Interview Highlights:**
+  - Engineered headless Blender (`build_wood_oak_city_3d.py`, `gen_wood_oak_textures.py`) and UE 5.2 (`ue52_import_wood_oak.py`, `make_wood_oak_lbp_t3d.py`, `patch_st02_geom_base.py`) scripts to generate a 24m × 24m `SM_WoodOakCity.fbx` arena with neon emissive signage and PBR textures.
+  - Built multi-version Python asset and pak-build pipelines (`build_stage_mods.py`–`v3.py`, `extract_all_rom_textures.py`, `prep_v3_assets.py`) paired with 19 custom retro skybox/floor textures in `artwork/`.
+  - Implemented `Manage-Tekken8-RetroMods.ps1` (`Menu`, `InstallAll`, `RemoveAll`, `Status`, `Toggle`) to safely enable, disable, or revert all 6 `_99_P` stage mods inside Tekken 8's `~mods` directory.
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators

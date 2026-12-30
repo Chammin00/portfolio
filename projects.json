@@ -1400,5 +1400,30 @@
             "action": "Built nocturne-spatial-glass.css and nocturne-spatial-glass.js with an accessible theme switcher persisted in localStorage, and wrote Install-NocturneTheme.ps1 to strip legacy injections and deploy updated assets across target HTML paths.",
             "result": "Synchronized 46 project dashboards to the Nocturne Atelier + Spatial Glass baseline with zero drifted copies and documented five follow-up UX enhancements."
         }
+    },
+    {
+        "id": "mod-tekken-8",
+        "title": "Tekken 8 Retro Stage Modding & 3D Pipeline",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Active Development",
+        "type": "UE 5.2 Stage Modding, Blender 3D Pipeline & PowerShell Manager",
+        "description": "Automated Tekken 8 retro stage modding pipeline and PowerShell mod manager transforming 6 Tekken 8 stages into classic SEGA and Nintendo arenas, including a full 3D Streets of Rage 2 Wood Oak City stage generated headlessly in Blender.",
+        "techStack": [
+            "Python 3",
+            "Blender Python (bpy / bmesh)",
+            "Unreal Engine 5.2",
+            "PowerShell 5.1 / 7+",
+            "FBX / T3D",
+            "retoc / texconv"
+        ],
+        "architecture": "Modular Python and Blender pipeline (build_stage_mods_v3.py, build_wood_oak_city_3d.py, gen_wood_oak_textures.py, ue52_import_wood_oak.py, make_wood_oak_lbp_t3d.py, patch_st02_geom_base.py) generating custom 3D FBX/T3D geometry and PBR/emissive textures, paired with Manage-Tekken8-RetroMods.ps1 for one-command ~mods installation, toggling, and vanilla reversion.",
+        "businessImpact": "Automates complex Unreal Engine 5.2 stage replacement, material reference auditing, and non-destructive mod toggling across 6 custom retro arenas with clean .gitignore separation of multi-gigabyte game binaries.",
+        "interviewStar": {
+            "situation": "Building custom Unreal Engine 5 stage replacements for Tekken 8 requires precise arena dimensions, material reference matching, and manual pak/utoc/ucas swapping.",
+            "task": "Automate 3D stage generation, texture extraction/preparation, UE 5.2 asset assembly, and reversible mod management across multiple retro themes.",
+            "action": "Created headless Blender 3D stage and PBR texture generators for Wood Oak City (SM_WoodOakCity.fbx), multi-stage Python build pipelines, and Manage-Tekken8-RetroMods.ps1 supporting Menu, InstallAll, RemoveAll, Status, and Toggle modes.",
+            "result": "Delivered a reproducible 6-stage SEGA and Nintendo retro mod suite with instant toggling and clean source-only Git version control."
+        }
     }
 ]
