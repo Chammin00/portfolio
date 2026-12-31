@@ -429,6 +429,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Built multi-version Python asset and pak-build pipelines (`build_stage_mods.py`–`v3.py`, `extract_all_rom_textures.py`, `prep_v3_assets.py`) paired with 19 custom retro skybox/floor textures in `artwork/`.
   - Implemented `Manage-Tekken8-RetroMods.ps1` (`Menu`, `InstallAll`, `RemoveAll`, `Status`, `Toggle`) to safely enable, disable, or revert all 6 `_99_P` stage mods inside Tekken 8's `~mods` directory.
 
+#### [Game Mods: Hitbox-Calibrated Character Sprite Packs & Multi-Engine Overhauls](https://github.com/Chammin00/mod-games)
+* **Category:** Multi-Engine Character Modding, C# BepInEx Plugins, UE5 RE-UE4SS & .NET 10 Overlays
+* **Tech Stack:** `C#` `.NET 10` `BepInEx 5 / 6 IL2CPP` `Lua (RE-UE4SS v4.0.0)` `Python 3` `PowerShell 5.1 / 7+` `HTML5 / Canvas`
+* **Overview:** Multi-engine character replacement suite pairing a centralized **SpriteCharacters** library (`11` authentic SNES, GBA, and Nintendo Switch sprite packs across `19` canonical animation states) with non-destructive mods for *Hollow Knight: Silksong*, *NINJA GAIDEN: Ragebound*, *Squirrel with a Gun*, *NINJA GAIDEN 2 Black*, *NINJA GAIDEN Sigma*, and *Ninja Gaiden (NES)*.
+* **Key Architecture & Interview Highlights:**
+  - Engineered a Python sprite atlas compiler (`SpriteCharacters/tools/build_sprite_packs.py`) and zero-server `previewer.html` outputting power-of-two RGBA atlases, `manifest.json` UV/torso-pivot definitions, and `packs_bundle.js`.
+  - Built C# Unity BepInEx 5 & BepInEx 6 IL2CPP plugins (`SilksongCharacterPack`, `SilksongDixieKong`, `RageboundCharacterPack`) calibrated dynamically to host `BoxCollider2D` bounds with `F6`–`F10` live character swapping, hitbox overlays, and scale tuning.
+  - Created RE-UE4SS v4.0.0 Lua 3D billboard replacements (`SquirrelWithAGunKirby`, `NinjaGaiden2BlackDiddy`), a 60 FPS `.NET 10` click-through `XInput` overlay (`NinjaGaidenSigmaDiddy`), and an `82`-tile Mesen `0.9.9` 4x HD Pack + 2bpp CHR ROM patcher (`NinjaGaidenNESDiddy`).
+
 ---
 
 ### 4. ðŸŽ“ EdTech & Technical Certification Simulators

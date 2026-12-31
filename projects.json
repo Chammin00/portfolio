@@ -1425,5 +1425,31 @@
             "action": "Created headless Blender 3D stage and PBR texture generators for Wood Oak City (SM_WoodOakCity.fbx), multi-stage Python build pipelines, and Manage-Tekken8-RetroMods.ps1 supporting Menu, InstallAll, RemoveAll, Status, and Toggle modes.",
             "result": "Delivered a reproducible 6-stage SEGA and Nintendo retro mod suite with instant toggling and clean source-only Git version control."
         }
+    },
+    {
+        "id": "mod-games",
+        "title": "Game Mods: Hitbox-Calibrated Character Sprite Packs & Multi-Engine Overhauls",
+        "category": "quant",
+        "categoryLabel": "Quant & Cloud Automation",
+        "badge": "Production-Ready",
+        "type": "Multi-Engine Sprite Replacement, C# BepInEx, UE5 RE-UE4SS & .NET 10 Overlay Suite",
+        "description": "Multi-engine character replacement suite pairing a centralized SpriteCharacters library (11 authentic SNES, GBA, and Nintendo Switch sprite packs across 19 canonical animation states) with non-destructive mods for Hollow Knight: Silksong, NINJA GAIDEN: Ragebound, Squirrel with a Gun, NINJA GAIDEN 2 Black, NINJA GAIDEN Sigma, and Ninja Gaiden (NES).",
+        "techStack": [
+            "C#",
+            ".NET 10",
+            "BepInEx 5 / 6 IL2CPP",
+            "Lua (RE-UE4SS v4.0.0)",
+            "Python 3",
+            "PowerShell 5.1 / 7+",
+            "HTML5 / Canvas"
+        ],
+        "architecture": "Centralized Python atlas pipeline (SpriteCharacters/tools/build_sprite_packs.py and previewer.html) feeding C# Unity BepInEx 5/6 IL2CPP plugins (SilksongCharacterPack, SilksongDixieKong, RageboundCharacterPack), RE-UE4SS v4.0.0 Lua 3D billboard mods (SquirrelWithAGunKirby, NinjaGaiden2BlackDiddy), a 60 FPS .NET 10 layered XInput overlay (NinjaGaidenSigmaDiddy), and a Mesen 0.9.9 4x HD Pack + 2bpp NES CHR ROM patcher (NinjaGaidenNESDiddy), each paired with PowerShell Install/Uninstall scripts.",
+        "businessImpact": "Delivers reproducible, non-destructive character replacement mods across four distinct game engines and retro ROM hardware without altering vanilla game files.",
+        "interviewStar": {
+            "situation": "Building character replacement mods across Unity, Unreal Engine 5, .NET desktop overlays, and NES ROMs typically duplicates sprite asset pipelines and breaks hitbox alignment or vanilla game files.",
+            "task": "Standardize an engine-agnostic character sprite atlas and manifest format alongside non-destructive plugin installers across 2D, 3D, and retro targets.",
+            "action": "Built SpriteCharacters with 11 torso-pivoted packs and 19 canonical animation states, then engineered hitbox-calibrated BepInEx 5/6 C# plugins, GC-pinned UE5 Paper2D billboard Lua mods, a .NET 10 layered overlay, and a Mesen HD/CHR ROM patcher.",
+            "result": "Shipped 7 modular game mod packages driven by one shared sprite library with live F6-F10 hotkeys and one-command vanilla restoration."
+        }
     }
 ]
