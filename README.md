@@ -513,6 +513,15 @@ Here are the key systems and applications actively in development, demonstrating
   - Engineered a Grand Art Deco Rotunda and multi-wing 3D environment (`js/scene_lobby.js`, `js/scene_rooms.js`, `js/lobby_replica_scene.js`) with GLTF models (`RobotExpressive.glb`, `PrimaryIonDrive.glb`), capsule collision guard (`js/capsule_physics_guard.js`), unified keyboard/multi-touch controls (`js/unified_input_controller.js`), and `localStorage` XP/notes persistence (`js/curriculum/index.js`).
   - Integrated domain-tagged question banks (`aws_saa_bank.js`, `comptia_sec_bank.js`, `rhcsa_labs_bank.js`), standalone SAA-C03 whitepaper reader & matching tools (`tools/`), and a Python HTTP + `/api/tts` server (`studio_server.py` on port `8890`) running `edge-tts` in isolated subprocesses with SHA-256 disk caching and offline `pyttsx3` fallback.
 
+#### [CCNA 200-301 v1.1 Zero-to-Hero Study Suite](https://github.com/Chammin00/ccna-bootcamp)
+* **Category:** Offline Network Engineering Bootcamp, Cisco IOS Lab & Android Car-Mode Suite
+* **Tech Stack:** `HTML5 / CSS3` `Vanilla JavaScript` `Capacitor / Android` `Java (Native TTS)` `Cisco IOS CLI Emulation` `PowerShell 7`
+* **Overview:** 100% offline CCNA 200-301 v1.1 certification bootcamp mapped day-by-day to Jeremy's IT Lab (126 videos across Days 1–63 + Mega Lab), uniting a stateful Cisco IOS CLI & IPv4/IPv6 subnetting lab, interactive 6-zone topology map, 240-question weighted exam simulator, Leitner SRS matching arena, and hands-free Android Car Mode.
+* **Key Architecture & Interview Highlights:**
+  - Built 8 zero-dependency offline web modules (`ccna-course-roadmap.html`, `ccna-topology-birdseye.html`, `ccna-study-reader.html`, `ccna-ios-terminal.html`, `ccna-exam-simulator.html`, `ccna-keyword-decoder.html`, `ccna-matching-arena.html`, `ccna-car-mode.html`) covering all 53 official CCNA v1.1 blueprint objectives (`1.1–6.7`), including STP Toolkit, AI/ML in NetOps, REST API auth, and Terraform.
+  - Engineered a stateful Router/Switch CLI emulator with 24 auto-graded IOS labs, Tab completion, `show` outputs, and an infinite VLSM/Wildcard/IPv6 subnetting drill alongside a 240-question (4 × 60-Q) timed simulator.
+  - Packaged with a Capacitor Android wrapper (`android-app/MainActivity.java`) exposing native offline Android `TextToSpeech` and `FLAG_KEEP_SCREEN_ON` for hands-free driving review via `Build-CCNA-APK.ps1`.
+
 ---
 
 ## ðŸ’¼ Enterprise Career Track Record

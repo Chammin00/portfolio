@@ -1451,5 +1451,30 @@
             "action": "Built SpriteCharacters with 11 torso-pivoted packs and 19 canonical animation states, then engineered hitbox-calibrated BepInEx 5/6 C# plugins, GC-pinned UE5 Paper2D billboard Lua mods, a .NET 10 layered overlay, and a Mesen HD/CHR ROM patcher.",
             "result": "Shipped 7 modular game mod packages driven by one shared sprite library with live F6-F10 hotkeys and one-command vanilla restoration."
         }
+    },
+    {
+        "id": "ccna-bootcamp",
+        "title": "CCNA 200-301 v1.1 Zero-to-Hero Study Suite",
+        "category": "edtech",
+        "categoryLabel": "EdTech & Cert Simulators",
+        "badge": "Production-Ready",
+        "type": "Offline Cisco CCNA Bootcamp, Stateful IOS Lab & Android Car-Mode Suite",
+        "description": "100% offline CCNA 200-301 v1.1 bootcamp mapped day-by-day to Jeremy's IT Lab (126 videos across Days 1-63 + Mega Lab), pairing a stateful Cisco IOS CLI & subnetting lab with an interactive 6-zone topology map, 240-question weighted exam simulator, Leitner SRS matching arena, and hands-free Android Car Mode.",
+        "techStack": [
+            "HTML5 / CSS3",
+            "Vanilla JavaScript",
+            "Capacitor / Android",
+            "Java (Native TTS)",
+            "Cisco IOS CLI Emulation",
+            "PowerShell 7"
+        ],
+        "architecture": "Zero-dependency offline web suite of 8 linked modules (index.html, ccna-course-roadmap.html, ccna-topology-birdseye.html, ccna-study-reader.html, ccna-ios-terminal.html, ccna-exam-simulator.html, ccna-keyword-decoder.html, ccna-matching-arena.html, ccna-car-mode.html) packaged with a Capacitor Android bridge (android-app/MainActivity.java, Build-CCNA-APK.ps1) providing native offline TextToSpeech and Wake Lock.",
+        "businessImpact": "Unifies full 63-day video tracking, 53/53 official CCNA v1.1 blueprint objectives, 24 auto-graded Cisco IOS CLI labs, and 240 weighted exam questions into a single offline desktop and Android Car Mode study platform.",
+        "interviewStar": {
+            "situation": "Preparing for Cisco CCNA 200-301 v1.1 across 63 days of video lectures, IOS configuration labs, subnetting speed drills, and new v1.1 topics (STP Toolkit, AI/ML in NetOps, REST auth, Terraform) usually requires juggling separate websites, Packet Tracer VMs, and flashcard apps.",
+            "task": "Build a 100% offline web and Android certification suite unifying a 126-video course tracker, stateful Cisco IOS CLI lab, interactive topology map, weighted 240-question simulator, and hands-free Car Mode.",
+            "action": "Engineered 8 modular offline HTML/JS apps featuring a stateful IOS CLI parser with 24 auto-graded labs and VLSM blitz drills, a 24-block animated enterprise topology map, a 4x60 weighted exam engine, Leitner SRS pairs, and a Capacitor Android wrapper with native TextToSpeech.",
+            "result": "Delivered a complete CCNA 200-301 v1.1 study platform covering 53/53 blueprint objectives with zero runtime dependencies and full offline Android APK packaging."
+        }
     }
 ]
